@@ -1,0 +1,757 @@
+Transaction_ID,Customer_ID,Customer_Name,Age,Country,City,Transaction_Date,Product_Category,Quantity,Unit_Price,Discount_Rate,Purchase_Amount,Payment_Mode,Sales_Channel,Is_Returned
+TXN-0001-001,CUST-0001,Customer 1,58,India,Delhi,2024-09-07,Beauty,2,5931.3,0.17,9845.96,COD,Website,No
+TXN-0001-002,CUST-0001,Customer 1,58,India,Delhi,2025-03-08,Electronics,1,885.51,0.06,832.38,COD,Website,No
+TXN-0001-003,CUST-0001,Customer 1,58,India,Delhi,2024-07-22,Sports,2,3676.29,0.07,6837.9,UPI,Mobile App,No
+TXN-0001-004,CUST-0001,Customer 1,58,India,Delhi,2025-03-08,Grocery,3,1370.51,0.24,3124.76,Net Banking,Website,No
+TXN-0001-005,CUST-0001,Customer 1,58,India,Delhi,2024-04-04,Sports,1,2967.99,0.09,2700.87,Net Banking,Website,No
+TXN-0001-006,CUST-0001,Customer 1,58,India,Delhi,2025-04-15,Fashion,4,768.58,0.07,2859.12,COD,Marketplace,No
+TXN-0001-007,CUST-0001,Customer 1,58,India,Delhi,2024-07-15,Fashion,1,5340.92,0.19,4326.15,UPI,Mobile App,No
+TXN-0002-001,CUST-0002,Customer 2,24,Canada,Bengaluru,2025-01-08,Home Decor,3,2938.87,0.17,7317.79,UPI,Mobile App,No
+TXN-0002-002,CUST-0002,Customer 2,24,Canada,Bengaluru,2024-09-07,Home Decor,4,3128.73,0.25,9386.19,COD,Mobile App,No
+TXN-0002-003,CUST-0002,Customer 2,24,Canada,Bengaluru,2024-11-28,Electronics,2,6601.15,0.2,10561.84,Wallet,Marketplace,No
+TXN-0002-004,CUST-0002,Customer 2,24,Canada,Bengaluru,2024-03-08,Beauty,5,7029.49,0.08,32335.65,Wallet,Store,No
+TXN-0002-005,CUST-0002,Customer 2,24,Canada,Bengaluru,2025-04-14,Home Decor,3,1246.1,0.19,3028.02,COD,Marketplace,No
+TXN-0002-006,CUST-0002,Customer 2,24,Canada,Bengaluru,2025-03-14,Sports,3,1871.67,0.25,4211.26,COD,Store,No
+TXN-0002-007,CUST-0002,Customer 2,24,Canada,Bengaluru,2024-04-03,Electronics,1,1349.8,0.04,1295.81,Wallet,Website,No
+TXN-0002-008,CUST-0002,Customer 2,24,Canada,Bengaluru,2025-01-29,Sports,5,7969.55,0.13,34667.54,COD,Website,No
+TXN-0002-009,CUST-0002,Customer 2,24,Canada,Bengaluru,2024-04-27,Books,3,1025.68,0.11,2738.57,Wallet,Website,No
+TXN-0002-010,CUST-0002,Customer 2,24,Canada,Bengaluru,2024-09-26,Home Decor,5,7314.13,0.22,28525.11,Net Banking,Mobile App,No
+TXN-0003-001,CUST-0003,Customer 3,27,UK,Hyderabad,2024-01-01,Grocery,4,302.89,0.23,932.9,Net Banking,Mobile App,No
+TXN-0003-002,CUST-0003,Customer 3,27,UK,Hyderabad,2024-02-29,Beauty,5,7583.55,0.02,37159.39,Wallet,Website,No
+TXN-0003-003,CUST-0003,Customer 3,27,UK,Hyderabad,2024-05-08,Home Decor,4,7582.76,0.04,29117.8,COD,Store,No
+TXN-0003-004,CUST-0003,Customer 3,27,UK,Hyderabad,2024-08-04,Beauty,3,3282.09,0.17,8172.4,Net Banking,Store,No
+TXN-0003-005,CUST-0003,Customer 3,27,UK,Hyderabad,2025-04-07,Fashion,2,1913.87,0.08,3521.52,COD,Mobile App,No
+TXN-0004-001,CUST-0004,Customer 4,55,USA,Delhi,2024-03-01,Beauty,1,7257.55,0.21,5733.46,UPI,Mobile App,No
+TXN-0004-002,CUST-0004,Customer 4,55,USA,Delhi,2024-10-12,Toys,2,4382.99,0.18,7188.1,COD,Store,No
+TXN-0004-003,CUST-0004,Customer 4,55,USA,Delhi,2024-09-05,Toys,4,1644.72,0.02,6447.3,Wallet,Marketplace,No
+TXN-0004-004,CUST-0004,Customer 4,55,USA,Delhi,2025-03-09,Sports,4,6931.12,0.01,27447.24,UPI,Website,No
+TXN-0005-001,CUST-0005,Customer 5,43,UK,Hyderabad,2024-09-11,Beauty,2,4359.84,0.04,8370.89,Card,Marketplace,No
+TXN-0005-002,CUST-0005,Customer 5,43,UK,Hyderabad,2025-04-18,Beauty,1,3628.58,0.22,2830.29,COD,Website,No
+TXN-0005-003,CUST-0005,Customer 5,43,UK,Hyderabad,2024-02-21,Electronics,1,7421.98,0.21,5863.36,Card,Store,No
+TXN-0005-004,CUST-0005,Customer 5,43,UK,Hyderabad,2025-05-12,Toys,2,6937.51,0.23,10683.77,Card,Store,No
+TXN-0006-001,CUST-0006,Customer 6,18,Canada,Bengaluru,2024-10-19,Sports,5,5345.69,0.12,23521.04,Card,Marketplace,No
+TXN-0006-002,CUST-0006,Customer 6,18,Canada,Bengaluru,2024-08-10,Electronics,5,5925.54,0.02,29035.15,Net Banking,Website,No
+TXN-0006-003,CUST-0006,Customer 6,18,Canada,Bengaluru,2024-02-21,Toys,5,7367.19,0.13,32047.28,UPI,Website,No
+TXN-0006-004,CUST-0006,Customer 6,18,Canada,Bengaluru,2024-07-09,Fashion,5,683.49,0.22,2665.61,Wallet,Website,No
+TXN-0006-005,CUST-0006,Customer 6,18,Canada,Bengaluru,2024-09-09,Electronics,5,793.57,0.16,3332.99,COD,Marketplace,No
+TXN-0006-006,CUST-0006,Customer 6,18,Canada,Bengaluru,2024-09-24,Beauty,3,2023.68,0.1,5463.94,Net Banking,Store,No
+TXN-0006-007,CUST-0006,Customer 6,18,Canada,Bengaluru,2024-11-19,Fashion,1,3747.54,0.25,2810.65,UPI,Website,No
+TXN-0006-008,CUST-0006,Customer 6,18,Canada,Bengaluru,2024-08-06,Books,2,7476.09,0.22,11662.7,Card,Marketplace,No
+TXN-0006-009,CUST-0006,Customer 6,18,Canada,Bengaluru,2024-10-18,Home Decor,4,6694.9,0.18,21959.27,COD,Website,No
+TXN-0006-010,CUST-0006,Customer 6,18,Canada,Bengaluru,2024-11-02,Fashion,2,2226.06,0.22,3472.65,COD,Mobile App,No
+TXN-0007-001,CUST-0007,Customer 7,35,UK,Jaipur,2024-12-17,Beauty,3,4117.46,0.06,11611.24,UPI,Website,No
+TXN-0007-002,CUST-0007,Customer 7,35,UK,Jaipur,2025-03-09,Books,1,177.83,0.19,144.04,Net Banking,Mobile App,No
+TXN-0007-003,CUST-0007,Customer 7,35,UK,Jaipur,2025-03-28,Sports,5,225.91,0.02,1106.96,Card,Website,No
+TXN-0007-004,CUST-0007,Customer 7,35,UK,Jaipur,2025-01-13,Home Decor,4,1150.45,0.08,4233.66,UPI,Marketplace,No
+TXN-0007-005,CUST-0007,Customer 7,35,UK,Jaipur,2024-08-03,Beauty,1,2926.38,0.14,2516.69,Wallet,Mobile App,No
+TXN-0007-006,CUST-0007,Customer 7,35,UK,Jaipur,2024-08-30,Home Decor,2,7069.12,0.01,13996.86,Net Banking,Store,No
+TXN-0008-001,CUST-0008,Customer 8,60,USA,Bengaluru,2024-04-20,Sports,1,6889.96,0.06,6476.56,Wallet,Marketplace,No
+TXN-0008-002,CUST-0008,Customer 8,60,USA,Bengaluru,2024-11-08,Beauty,2,335.77,0.05,637.96,Net Banking,Marketplace,No
+TXN-0008-003,CUST-0008,Customer 8,60,USA,Bengaluru,2024-03-12,Books,3,5185.63,0.1,14001.2,COD,Marketplace,No
+TXN-0008-004,CUST-0008,Customer 8,60,USA,Bengaluru,2024-01-29,Fashion,3,1551.76,0.24,3538.01,Net Banking,Website,No
+TXN-0008-005,CUST-0008,Customer 8,60,USA,Bengaluru,2024-04-21,Sports,3,5869.08,0.08,16198.66,COD,Website,No
+TXN-0009-001,CUST-0009,Customer 9,42,Australia,Mumbai,2024-02-15,Sports,1,4231.37,0.2,3385.1,Card,Marketplace,No
+TXN-0009-002,CUST-0009,Customer 9,42,Australia,Mumbai,2025-03-17,Fashion,3,5041.77,0.17,12554.01,UPI,Marketplace,No
+TXN-0009-003,CUST-0009,Customer 9,42,Australia,Mumbai,2025-06-03,Books,4,2710.54,0.17,8998.99,COD,Mobile App,No
+TXN-0009-004,CUST-0009,Customer 9,42,Australia,Mumbai,2024-07-15,Sports,4,5466.95,0.23,16838.21,COD,Marketplace,No
+TXN-0009-005,CUST-0009,Customer 9,42,Australia,Mumbai,2025-02-19,Electronics,3,2402.27,0.11,6414.06,COD,Marketplace,No
+TXN-0009-006,CUST-0009,Customer 9,42,Australia,Mumbai,2025-04-21,Toys,4,5453.67,0.13,18978.77,Card,Website,No
+TXN-0009-007,CUST-0009,Customer 9,42,Australia,Mumbai,2024-10-17,Grocery,1,6574.62,0.19,5325.44,Net Banking,Mobile App,No
+TXN-0010-001,CUST-0010,Customer 10,30,USA,Delhi,2024-09-07,Toys,5,6820.44,0.02,33420.16,Wallet,Mobile App,No
+TXN-0010-002,CUST-0010,Customer 10,30,USA,Delhi,2025-01-28,Toys,4,2065.28,0.16,6939.34,UPI,Website,No
+TXN-0010-003,CUST-0010,Customer 10,30,USA,Delhi,2025-03-11,Beauty,2,6462.26,0.17,10727.35,Wallet,Website,No
+TXN-0011-001,CUST-0011,Customer 11,53,USA,Hyderabad,2025-04-12,Home Decor,4,5390.49,0.25,16171.47,COD,Marketplace,No
+TXN-0011-002,CUST-0011,Customer 11,53,USA,Hyderabad,2025-03-29,Sports,5,3650.42,0.04,17522.02,Wallet,Store,No
+TXN-0011-003,CUST-0011,Customer 11,53,USA,Hyderabad,2024-09-22,Beauty,3,6161.64,0.13,16081.88,Card,Marketplace,No
+TXN-0011-004,CUST-0011,Customer 11,53,USA,Hyderabad,2025-03-26,Fashion,3,1990.77,0.08,5494.53,COD,Website,No
+TXN-0012-001,CUST-0012,Customer 12,26,USA,Mumbai,2024-06-05,Beauty,1,3406.71,0.08,3134.17,Wallet,Store,No
+TXN-0012-002,CUST-0012,Customer 12,26,USA,Mumbai,2024-03-04,Beauty,4,3207.39,0.19,10391.94,UPI,Store,No
+TXN-0012-003,CUST-0012,Customer 12,26,USA,Mumbai,2025-05-03,Electronics,3,2494.11,0.1,6734.1,Wallet,Mobile App,No
+TXN-0012-004,CUST-0012,Customer 12,26,USA,Mumbai,2025-05-14,Beauty,3,3571.31,0.01,10606.79,Net Banking,Store,No
+TXN-0012-005,CUST-0012,Customer 12,26,USA,Mumbai,2024-06-18,Toys,2,7848.67,0.13,13656.69,Wallet,Website,No
+TXN-0012-006,CUST-0012,Customer 12,26,USA,Mumbai,2024-03-26,Sports,2,6954.78,0.05,13214.08,Net Banking,Store,No
+TXN-0012-007,CUST-0012,Customer 12,26,USA,Mumbai,2024-12-01,Beauty,4,2715.74,0.19,8799.0,Wallet,Marketplace,No
+TXN-0012-008,CUST-0012,Customer 12,26,USA,Mumbai,2025-03-07,Books,1,3841.91,0.19,3111.95,UPI,Marketplace,No
+TXN-0012-009,CUST-0012,Customer 12,26,USA,Mumbai,2024-08-17,Fashion,1,6070.73,0.24,4613.75,Card,Website,No
+TXN-0013-001,CUST-0013,Customer 13,57,USA,Mumbai,2025-04-29,Fashion,5,7589.89,0.12,33395.52,Net Banking,Marketplace,No
+TXN-0013-002,CUST-0013,Customer 13,57,USA,Mumbai,2024-06-20,Fashion,2,7723.06,0.03,14982.74,UPI,Marketplace,No
+TXN-0013-003,CUST-0013,Customer 13,57,USA,Mumbai,2025-01-19,Sports,2,746.57,0.17,1239.31,Card,Website,No
+TXN-0013-004,CUST-0013,Customer 13,57,USA,Mumbai,2024-11-04,Fashion,5,6293.69,0.09,28636.29,Wallet,Marketplace,No
+TXN-0013-005,CUST-0013,Customer 13,57,USA,Mumbai,2024-03-11,Grocery,1,6819.17,0.21,5387.14,UPI,Store,No
+TXN-0014-001,CUST-0014,Customer 14,41,Canada,Chandigarh,2025-03-21,Home Decor,5,7728.97,0.07,35939.71,COD,Store,No
+TXN-0014-002,CUST-0014,Customer 14,41,Canada,Chandigarh,2025-04-21,Sports,5,2256.9,0.21,8914.76,UPI,Marketplace,No
+TXN-0014-003,CUST-0014,Customer 14,41,Canada,Chandigarh,2025-04-06,Beauty,4,4623.32,0.17,15349.42,Net Banking,Website,No
+TXN-0014-004,CUST-0014,Customer 14,41,Canada,Chandigarh,2025-05-21,Grocery,2,3977.27,0.09,7238.63,Net Banking,Marketplace,No
+TXN-0014-005,CUST-0014,Customer 14,41,Canada,Chandigarh,2024-10-13,Books,5,229.69,0.24,872.82,UPI,Mobile App,No
+TXN-0015-001,CUST-0015,Customer 15,44,Canada,Jaipur,2025-05-02,Toys,4,6374.52,0.02,24988.12,Card,Store,No
+TXN-0015-002,CUST-0015,Customer 15,44,Canada,Jaipur,2024-09-06,Books,5,3046.81,0.14,13101.28,Net Banking,Store,No
+TXN-0015-003,CUST-0015,Customer 15,44,Canada,Jaipur,2024-12-04,Grocery,4,2276.69,0.06,8560.35,UPI,Mobile App,No
+TXN-0015-004,CUST-0015,Customer 15,44,Canada,Jaipur,2024-11-19,Fashion,5,7614.39,0.17,31599.72,Card,Mobile App,No
+TXN-0015-005,CUST-0015,Customer 15,44,Canada,Jaipur,2025-05-10,Books,5,7816.37,0.13,34001.21,Net Banking,Website,No
+TXN-0015-006,CUST-0015,Customer 15,44,Canada,Jaipur,2024-07-17,Books,2,2982.92,0.08,5488.57,COD,Mobile App,No
+TXN-0016-001,CUST-0016,Customer 16,35,India,Delhi,2024-10-26,Home Decor,4,955.31,0.0,3821.24,Net Banking,Store,No
+TXN-0016-002,CUST-0016,Customer 16,35,India,Delhi,2025-05-05,Toys,3,1597.25,0.01,4743.83,Wallet,Website,No
+TXN-0016-003,CUST-0016,Customer 16,35,India,Delhi,2024-03-07,Sports,4,731.55,0.16,2458.01,UPI,Mobile App,No
+TXN-0016-004,CUST-0016,Customer 16,35,India,Delhi,2024-06-01,Books,1,7952.26,0.03,7713.69,Wallet,Mobile App,No
+TXN-0016-005,CUST-0016,Customer 16,35,India,Delhi,2025-01-24,Toys,4,2484.22,0.15,8446.35,Wallet,Marketplace,No
+TXN-0016-006,CUST-0016,Customer 16,35,India,Delhi,2024-03-02,Fashion,2,5060.29,0.07,9412.14,UPI,Mobile App,No
+TXN-0016-007,CUST-0016,Customer 16,35,India,Delhi,2024-09-02,Home Decor,5,739.26,0.0,3696.3,Wallet,Store,No
+TXN-0016-008,CUST-0016,Customer 16,35,India,Delhi,2024-10-25,Electronics,2,2411.62,0.07,4485.61,Wallet,Website,No
+TXN-0016-009,CUST-0016,Customer 16,35,India,Delhi,2024-08-27,Books,5,5340.29,0.23,20560.12,Wallet,Website,No
+TXN-0016-010,CUST-0016,Customer 16,35,India,Delhi,2024-08-18,Home Decor,3,6639.05,0.02,19518.81,Card,Marketplace,No
+TXN-0016-011,CUST-0016,Customer 16,35,India,Delhi,2024-10-22,Toys,1,3829.28,0.08,3522.94,Wallet,Marketplace,No
+TXN-0017-001,CUST-0017,Customer 17,50,Australia,Pune,2024-03-23,Electronics,4,5916.09,0.15,20114.71,UPI,Website,No
+TXN-0017-002,CUST-0017,Customer 17,50,Australia,Pune,2024-08-22,Electronics,3,4673.54,0.19,11356.7,Card,Store,No
+TXN-0017-003,CUST-0017,Customer 17,50,Australia,Pune,2025-03-28,Books,2,7976.02,0.11,14197.32,Wallet,Website,No
+TXN-0017-004,CUST-0017,Customer 17,50,Australia,Pune,2025-04-26,Grocery,4,2766.47,0.17,9184.68,Card,Marketplace,No
+TXN-0017-005,CUST-0017,Customer 17,50,Australia,Pune,2025-02-25,Toys,3,5351.28,0.1,14448.46,COD,Website,No
+TXN-0017-006,CUST-0017,Customer 17,50,Australia,Pune,2025-04-10,Fashion,3,2131.33,0.03,6202.17,Wallet,Website,No
+TXN-0017-007,CUST-0017,Customer 17,50,Australia,Pune,2025-04-18,Sports,1,1622.52,0.09,1476.49,Wallet,Store,No
+TXN-0017-008,CUST-0017,Customer 17,50,Australia,Pune,2024-02-22,Beauty,3,4461.37,0.23,10305.76,Wallet,Store,No
+TXN-0017-009,CUST-0017,Customer 17,50,Australia,Pune,2024-05-04,Electronics,5,6424.61,0.18,26340.9,Net Banking,Website,No
+TXN-0017-010,CUST-0017,Customer 17,50,Australia,Pune,2025-02-21,Fashion,2,7939.22,0.23,12226.4,Wallet,Website,No
+TXN-0018-001,CUST-0018,Customer 18,59,USA,Pune,2024-10-06,Sports,4,7844.92,0.06,29496.9,COD,Mobile App,No
+TXN-0018-002,CUST-0018,Customer 18,59,USA,Pune,2025-01-27,Beauty,5,4139.69,0.22,16144.79,UPI,Marketplace,No
+TXN-0018-003,CUST-0018,Customer 18,59,USA,Pune,2025-02-28,Grocery,5,2247.31,0.0,11236.55,Net Banking,Store,No
+TXN-0018-004,CUST-0018,Customer 18,59,USA,Pune,2024-06-01,Toys,5,3952.08,0.08,18179.57,COD,Store,No
+TXN-0018-005,CUST-0018,Customer 18,59,USA,Pune,2025-04-11,Grocery,2,7849.08,0.06,14756.27,Wallet,Mobile App,No
+TXN-0018-006,CUST-0018,Customer 18,59,USA,Pune,2025-02-24,Electronics,3,5995.94,0.18,14750.01,Wallet,Store,No
+TXN-0018-007,CUST-0018,Customer 18,59,USA,Pune,2024-06-04,Toys,1,1141.03,0.24,867.18,Net Banking,Website,No
+TXN-0019-001,CUST-0019,Customer 19,46,India,Jaipur,2024-01-16,Home Decor,4,6986.82,0.24,21239.93,UPI,Store,No
+TXN-0019-002,CUST-0019,Customer 19,46,India,Jaipur,2024-09-28,Grocery,5,5587.73,0.16,23468.47,Net Banking,Store,No
+TXN-0019-003,CUST-0019,Customer 19,46,India,Jaipur,2024-11-20,Toys,5,431.81,0.02,2115.87,Net Banking,Mobile App,No
+TXN-0019-004,CUST-0019,Customer 19,46,India,Jaipur,2024-04-02,Sports,1,6118.9,0.18,5017.5,UPI,Store,No
+TXN-0019-005,CUST-0019,Customer 19,46,India,Jaipur,2024-06-19,Books,1,511.03,0.2,408.82,Net Banking,Marketplace,No
+TXN-0019-006,CUST-0019,Customer 19,46,India,Jaipur,2025-01-18,Sports,2,2066.95,0.1,3720.51,Card,Mobile App,No
+TXN-0019-007,CUST-0019,Customer 19,46,India,Jaipur,2024-06-28,Fashion,5,6986.09,0.15,29690.88,Card,Store,No
+TXN-0019-008,CUST-0019,Customer 19,46,India,Jaipur,2024-05-26,Beauty,4,5157.55,0.11,18360.88,UPI,Store,No
+TXN-0019-009,CUST-0019,Customer 19,46,India,Jaipur,2024-10-21,Home Decor,1,3617.58,0.09,3292.0,COD,Marketplace,No
+TXN-0019-010,CUST-0019,Customer 19,46,India,Jaipur,2025-03-10,Books,4,6785.64,0.05,25785.43,Wallet,Store,No
+TXN-0020-001,CUST-0020,Customer 20,24,USA,Pune,2025-01-02,Books,3,322.23,0.21,763.69,Wallet,Marketplace,No
+TXN-0020-002,CUST-0020,Customer 20,24,USA,Pune,2024-01-09,Electronics,5,5999.6,0.21,23698.42,Net Banking,Mobile App,No
+TXN-0020-003,CUST-0020,Customer 20,24,USA,Pune,2024-12-26,Beauty,2,5024.0,0.17,8339.84,Card,Website,No
+TXN-0020-004,CUST-0020,Customer 20,24,USA,Pune,2024-02-10,Books,4,411.91,0.09,1499.35,Card,Website,No
+TXN-0020-005,CUST-0020,Customer 20,24,USA,Pune,2024-10-29,Grocery,4,1528.77,0.03,5931.63,COD,Marketplace,No
+TXN-0020-006,CUST-0020,Customer 20,24,USA,Pune,2025-05-28,Books,2,2167.22,0.21,3424.21,Wallet,Marketplace,No
+TXN-0020-007,CUST-0020,Customer 20,24,USA,Pune,2024-12-12,Fashion,4,7708.71,0.04,29601.45,Card,Store,No
+TXN-0020-008,CUST-0020,Customer 20,24,USA,Pune,2025-01-09,Fashion,4,259.26,0.13,902.22,Wallet,Marketplace,No
+TXN-0020-009,CUST-0020,Customer 20,24,USA,Pune,2024-09-25,Sports,3,1000.52,0.06,2821.47,UPI,Marketplace,No
+TXN-0020-010,CUST-0020,Customer 20,24,USA,Pune,2024-08-14,Fashion,4,7288.69,0.08,26822.38,Wallet,Website,No
+TXN-0020-011,CUST-0020,Customer 20,24,USA,Pune,2024-05-23,Electronics,1,2539.26,0.12,2234.55,UPI,Mobile App,No
+TXN-0020-012,CUST-0020,Customer 20,24,USA,Pune,2024-05-18,Sports,4,3062.44,0.24,9309.82,COD,Store,No
+TXN-0021-001,CUST-0021,Customer 21,55,USA,Pune,2025-05-16,Sports,3,406.82,0.09,1110.62,Wallet,Store,No
+TXN-0021-002,CUST-0021,Customer 21,55,USA,Pune,2024-08-29,Grocery,1,7850.28,0.09,7143.75,Net Banking,Website,No
+TXN-0021-003,CUST-0021,Customer 21,55,USA,Pune,2025-02-11,Books,2,7750.42,0.24,11780.64,Wallet,Website,No
+TXN-0021-004,CUST-0021,Customer 21,55,USA,Pune,2024-08-05,Electronics,1,6326.34,0.06,5946.76,Card,Mobile App,No
+TXN-0022-001,CUST-0022,Customer 22,22,Australia,Mumbai,2024-08-09,Beauty,3,6228.79,0.2,14949.1,COD,Website,No
+TXN-0022-002,CUST-0022,Customer 22,22,Australia,Mumbai,2024-10-10,Home Decor,2,4390.69,0.2,7025.1,UPI,Website,No
+TXN-0022-003,CUST-0022,Customer 22,22,Australia,Mumbai,2024-05-14,Electronics,3,6351.38,0.06,17910.89,Net Banking,Website,No
+TXN-0022-004,CUST-0022,Customer 22,22,Australia,Mumbai,2024-06-27,Books,1,1145.05,0.11,1019.09,UPI,Website,No
+TXN-0022-005,CUST-0022,Customer 22,22,Australia,Mumbai,2025-05-02,Toys,3,4178.92,0.03,12160.66,COD,Mobile App,No
+TXN-0022-006,CUST-0022,Customer 22,22,Australia,Mumbai,2024-02-14,Books,4,5200.22,0.01,20592.87,Wallet,Store,No
+TXN-0022-007,CUST-0022,Customer 22,22,Australia,Mumbai,2025-03-12,Fashion,4,5742.35,0.11,20442.77,UPI,Marketplace,No
+TXN-0022-008,CUST-0022,Customer 22,22,Australia,Mumbai,2024-05-31,Fashion,2,2308.88,0.16,3878.92,COD,Marketplace,No
+TXN-0022-009,CUST-0022,Customer 22,22,Australia,Mumbai,2025-01-25,Books,4,4118.58,0.11,14662.14,UPI,Mobile App,No
+TXN-0022-010,CUST-0022,Customer 22,22,Australia,Mumbai,2025-03-16,Toys,2,3398.44,0.21,5369.54,Wallet,Store,No
+TXN-0022-011,CUST-0022,Customer 22,22,Australia,Mumbai,2024-04-07,Grocery,4,2603.31,0.06,9788.45,Card,Store,No
+TXN-0022-012,CUST-0022,Customer 22,22,Australia,Mumbai,2024-03-09,Fashion,1,881.86,0.02,864.22,Net Banking,Mobile App,No
+TXN-0023-001,CUST-0023,Customer 23,53,India,Jaipur,2024-12-03,Fashion,4,2925.74,0.17,9713.46,Wallet,Website,No
+TXN-0023-002,CUST-0023,Customer 23,53,India,Jaipur,2024-10-21,Books,3,963.26,0.13,2514.11,Card,Store,No
+TXN-0023-003,CUST-0023,Customer 23,53,India,Jaipur,2024-08-17,Fashion,3,6786.18,0.09,18526.27,Net Banking,Mobile App,No
+TXN-0023-004,CUST-0023,Customer 23,53,India,Jaipur,2025-03-15,Electronics,5,7443.31,0.21,29401.07,Net Banking,Website,No
+TXN-0023-005,CUST-0023,Customer 23,53,India,Jaipur,2024-07-03,Books,3,7384.07,0.09,20158.51,Card,Mobile App,No
+TXN-0023-006,CUST-0023,Customer 23,53,India,Jaipur,2025-02-14,Fashion,2,5966.61,0.24,9069.25,UPI,Mobile App,No
+TXN-0023-007,CUST-0023,Customer 23,53,India,Jaipur,2025-01-20,Sports,4,2826.03,0.09,10286.75,Net Banking,Website,No
+TXN-0023-008,CUST-0023,Customer 23,53,India,Jaipur,2024-02-23,Home Decor,2,6072.32,0.01,12023.19,UPI,Marketplace,No
+TXN-0023-009,CUST-0023,Customer 23,53,India,Jaipur,2025-03-29,Sports,4,4915.55,0.1,17695.98,Card,Website,No
+TXN-0023-010,CUST-0023,Customer 23,53,India,Jaipur,2024-12-19,Sports,1,2373.48,0.17,1969.99,Wallet,Marketplace,No
+TXN-0023-011,CUST-0023,Customer 23,53,India,Jaipur,2024-02-16,Beauty,4,7877.9,0.01,31196.48,Card,Marketplace,No
+TXN-0024-001,CUST-0024,Customer 24,31,USA,Hyderabad,2024-10-23,Grocery,1,210.68,0.19,170.65,Card,Mobile App,No
+TXN-0024-002,CUST-0024,Customer 24,31,USA,Hyderabad,2025-01-24,Beauty,5,4535.98,0.17,18824.32,Net Banking,Website,No
+TXN-0024-003,CUST-0024,Customer 24,31,USA,Hyderabad,2025-02-10,Electronics,4,297.12,0.23,915.13,Net Banking,Store,No
+TXN-0024-004,CUST-0024,Customer 24,31,USA,Hyderabad,2025-02-18,Sports,3,1054.11,0.01,3130.71,Net Banking,Mobile App,No
+TXN-0024-005,CUST-0024,Customer 24,31,USA,Hyderabad,2025-04-16,Grocery,1,3578.19,0.03,3470.84,Wallet,Store,No
+TXN-0024-006,CUST-0024,Customer 24,31,USA,Hyderabad,2024-03-21,Sports,3,6004.57,0.06,16932.89,Card,Website,No
+TXN-0024-007,CUST-0024,Customer 24,31,USA,Hyderabad,2024-04-26,Beauty,3,2906.13,0.24,6625.98,Card,Mobile App,No
+TXN-0025-001,CUST-0025,Customer 25,24,USA,Bengaluru,2024-06-26,Home Decor,1,1540.6,0.19,1247.89,Wallet,Store,No
+TXN-0025-002,CUST-0025,Customer 25,24,USA,Bengaluru,2025-04-04,Grocery,3,1335.02,0.02,3924.96,Wallet,Marketplace,No
+TXN-0025-003,CUST-0025,Customer 25,24,USA,Bengaluru,2024-10-08,Electronics,3,4132.59,0.08,11405.95,Wallet,Website,No
+TXN-0025-004,CUST-0025,Customer 25,24,USA,Bengaluru,2024-02-28,Grocery,3,752.34,0.22,1760.48,UPI,Store,No
+TXN-0025-005,CUST-0025,Customer 25,24,USA,Bengaluru,2025-04-18,Electronics,4,7286.04,0.14,25063.98,Card,Marketplace,No
+TXN-0025-006,CUST-0025,Customer 25,24,USA,Bengaluru,2025-05-02,Home Decor,1,3686.61,0.2,2949.29,Net Banking,Website,No
+TXN-0026-001,CUST-0026,Customer 26,50,USA,Delhi,2025-03-24,Toys,5,4253.57,0.04,20417.14,Net Banking,Marketplace,No
+TXN-0026-002,CUST-0026,Customer 26,50,USA,Delhi,2025-01-31,Sports,3,5479.35,0.01,16273.67,Net Banking,Website,No
+TXN-0026-003,CUST-0026,Customer 26,50,USA,Delhi,2024-12-03,Fashion,5,5475.28,0.07,25460.05,COD,Mobile App,No
+TXN-0026-004,CUST-0026,Customer 26,50,USA,Delhi,2024-12-07,Fashion,5,5359.36,0.23,20633.54,Net Banking,Store,No
+TXN-0026-005,CUST-0026,Customer 26,50,USA,Delhi,2024-05-12,Fashion,3,4537.54,0.16,11434.6,Net Banking,Mobile App,No
+TXN-0026-006,CUST-0026,Customer 26,50,USA,Delhi,2024-04-05,Sports,5,2990.35,0.09,13606.09,Card,Mobile App,No
+TXN-0027-001,CUST-0027,Customer 27,39,Canada,Mumbai,2024-05-20,Home Decor,1,2471.97,0.2,1977.58,COD,Website,No
+TXN-0027-002,CUST-0027,Customer 27,39,Canada,Mumbai,2024-12-10,Home Decor,5,3107.25,0.04,14914.8,COD,Mobile App,No
+TXN-0027-003,CUST-0027,Customer 27,39,Canada,Mumbai,2025-03-24,Electronics,4,3009.75,0.18,9871.98,Wallet,Marketplace,No
+TXN-0027-004,CUST-0027,Customer 27,39,Canada,Mumbai,2025-04-04,Beauty,5,2027.47,0.24,7704.39,Wallet,Mobile App,No
+TXN-0027-005,CUST-0027,Customer 27,39,Canada,Mumbai,2025-01-11,Toys,4,6190.09,0.19,20055.89,COD,Store,No
+TXN-0027-006,CUST-0027,Customer 27,39,Canada,Mumbai,2024-06-14,Beauty,5,1236.43,0.06,5811.22,Wallet,Marketplace,No
+TXN-0028-001,CUST-0028,Customer 28,53,India,Chandigarh,2024-05-07,Books,1,6140.47,0.07,5710.64,COD,Mobile App,No
+TXN-0028-002,CUST-0028,Customer 28,53,India,Chandigarh,2025-03-23,Fashion,2,6561.12,0.22,10235.35,UPI,Store,No
+TXN-0028-003,CUST-0028,Customer 28,53,India,Chandigarh,2024-02-24,Sports,5,3085.6,0.1,13885.2,UPI,Marketplace,No
+TXN-0028-004,CUST-0028,Customer 28,53,India,Chandigarh,2024-08-17,Electronics,3,7456.98,0.21,17673.04,Net Banking,Mobile App,No
+TXN-0028-005,CUST-0028,Customer 28,53,India,Chandigarh,2024-05-20,Electronics,3,7351.56,0.12,19408.12,Card,Store,No
+TXN-0028-006,CUST-0028,Customer 28,53,India,Chandigarh,2025-04-04,Electronics,1,299.18,0.05,284.22,Card,Store,No
+TXN-0028-007,CUST-0028,Customer 28,53,India,Chandigarh,2024-04-23,Books,2,2514.04,0.01,4977.8,Wallet,Store,No
+TXN-0028-008,CUST-0028,Customer 28,53,India,Chandigarh,2024-03-05,Fashion,4,4834.4,0.0,19337.6,COD,Mobile App,No
+TXN-0028-009,CUST-0028,Customer 28,53,India,Chandigarh,2024-05-27,Books,4,162.28,0.09,590.7,COD,Store,No
+TXN-0028-010,CUST-0028,Customer 28,53,India,Chandigarh,2024-07-10,Fashion,5,7801.04,0.02,38225.1,COD,Website,No
+TXN-0028-011,CUST-0028,Customer 28,53,India,Chandigarh,2025-02-03,Toys,1,5140.02,0.25,3855.02,Net Banking,Website,No
+TXN-0029-001,CUST-0029,Customer 29,40,India,Bengaluru,2024-04-16,Grocery,2,498.04,0.14,856.63,Card,Store,No
+TXN-0029-002,CUST-0029,Customer 29,40,India,Bengaluru,2025-05-05,Home Decor,2,645.34,0.19,1045.45,Wallet,Website,No
+TXN-0029-003,CUST-0029,Customer 29,40,India,Bengaluru,2024-10-27,Beauty,1,6360.21,0.22,4960.96,Net Banking,Marketplace,No
+TXN-0029-004,CUST-0029,Customer 29,40,India,Bengaluru,2025-02-11,Toys,3,437.47,0.16,1102.42,Net Banking,Marketplace,No
+TXN-0029-005,CUST-0029,Customer 29,40,India,Bengaluru,2024-02-18,Grocery,3,1127.13,0.09,3077.06,Wallet,Store,No
+TXN-0029-006,CUST-0029,Customer 29,40,India,Bengaluru,2025-01-30,Grocery,2,4045.2,0.12,7119.55,COD,Marketplace,No
+TXN-0030-001,CUST-0030,Customer 30,23,Canada,Delhi,2024-07-03,Books,3,955.39,0.08,2636.88,Net Banking,Marketplace,No
+TXN-0030-002,CUST-0030,Customer 30,23,Canada,Delhi,2025-04-01,Sports,2,5564.65,0.09,10127.66,UPI,Marketplace,No
+TXN-0030-003,CUST-0030,Customer 30,23,Canada,Delhi,2025-03-21,Books,1,739.07,0.16,620.82,Net Banking,Mobile App,No
+TXN-0030-004,CUST-0030,Customer 30,23,Canada,Delhi,2024-02-01,Home Decor,5,5473.0,0.11,24354.85,Card,Website,No
+TXN-0030-005,CUST-0030,Customer 30,23,Canada,Delhi,2024-08-29,Grocery,3,3155.41,0.14,8140.96,COD,Mobile App,No
+TXN-0030-006,CUST-0030,Customer 30,23,Canada,Delhi,2025-04-05,Grocery,3,3634.92,0.02,10686.66,Card,Marketplace,No
+TXN-0030-007,CUST-0030,Customer 30,23,Canada,Delhi,2025-02-11,Grocery,3,2109.45,0.03,6138.5,Card,Store,No
+TXN-0030-008,CUST-0030,Customer 30,23,Canada,Delhi,2025-01-31,Fashion,3,6233.47,0.18,15334.34,Card,Marketplace,No
+TXN-0030-009,CUST-0030,Customer 30,23,Canada,Delhi,2025-05-17,Beauty,1,1215.47,0.02,1191.16,Card,Store,No
+TXN-0031-001,CUST-0031,Customer 31,23,UK,Chandigarh,2024-03-07,Books,3,6833.19,0.18,16809.65,Card,Marketplace,No
+TXN-0031-002,CUST-0031,Customer 31,23,UK,Chandigarh,2025-06-04,Beauty,1,7883.29,0.2,6306.63,Card,Store,No
+TXN-0031-003,CUST-0031,Customer 31,23,UK,Chandigarh,2024-01-27,Grocery,5,4642.38,0.12,20426.47,COD,Mobile App,No
+TXN-0031-004,CUST-0031,Customer 31,23,UK,Chandigarh,2024-03-29,Fashion,3,3275.56,0.18,8057.88,Wallet,Store,No
+TXN-0031-005,CUST-0031,Customer 31,23,UK,Chandigarh,2025-02-23,Fashion,2,7783.18,0.16,13075.74,Wallet,Store,No
+TXN-0031-006,CUST-0031,Customer 31,23,UK,Chandigarh,2024-12-18,Home Decor,5,5172.38,0.05,24568.81,Card,Store,No
+TXN-0031-007,CUST-0031,Customer 31,23,UK,Chandigarh,2025-05-29,Electronics,1,4217.1,0.08,3879.73,Card,Marketplace,No
+TXN-0031-008,CUST-0031,Customer 31,23,UK,Chandigarh,2024-08-18,Grocery,5,7175.17,0.21,28341.92,Net Banking,Mobile App,No
+TXN-0032-001,CUST-0032,Customer 32,58,Australia,Bengaluru,2024-11-06,Fashion,5,5181.75,0.15,22022.44,COD,Mobile App,No
+TXN-0032-002,CUST-0032,Customer 32,58,Australia,Bengaluru,2024-06-24,Grocery,5,473.38,0.22,1846.18,UPI,Website,No
+TXN-0032-003,CUST-0032,Customer 32,58,Australia,Bengaluru,2024-09-28,Beauty,5,3420.21,0.16,14364.88,Wallet,Marketplace,No
+TXN-0032-004,CUST-0032,Customer 32,58,Australia,Bengaluru,2024-11-05,Toys,2,6466.8,0.17,10734.89,Net Banking,Store,No
+TXN-0032-005,CUST-0032,Customer 32,58,Australia,Bengaluru,2024-03-15,Electronics,2,3600.9,0.12,6337.58,Card,Marketplace,No
+TXN-0033-001,CUST-0033,Customer 33,56,USA,Bengaluru,2024-12-19,Sports,2,6121.22,0.13,10650.92,UPI,Marketplace,No
+TXN-0033-002,CUST-0033,Customer 33,56,USA,Bengaluru,2024-09-04,Toys,1,2249.65,0.06,2114.67,UPI,Website,No
+TXN-0033-003,CUST-0033,Customer 33,56,USA,Bengaluru,2024-10-24,Sports,5,3432.36,0.24,13042.97,Card,Marketplace,No
+TXN-0033-004,CUST-0033,Customer 33,56,USA,Bengaluru,2024-11-16,Beauty,2,4061.38,0.13,7066.8,Wallet,Marketplace,No
+TXN-0033-005,CUST-0033,Customer 33,56,USA,Bengaluru,2025-05-24,Electronics,1,7570.08,0.13,6585.97,Card,Mobile App,No
+TXN-0033-006,CUST-0033,Customer 33,56,USA,Bengaluru,2024-12-27,Electronics,1,2358.65,0.15,2004.85,Wallet,Marketplace,No
+TXN-0033-007,CUST-0033,Customer 33,56,USA,Bengaluru,2024-01-09,Fashion,4,1201.39,0.07,4469.17,Net Banking,Store,No
+TXN-0033-008,CUST-0033,Customer 33,56,USA,Bengaluru,2025-01-09,Electronics,4,551.59,0.14,1897.47,Net Banking,Marketplace,No
+TXN-0034-001,CUST-0034,Customer 34,22,Canada,Jaipur,2024-10-13,Fashion,2,7804.4,0.1,14047.92,Net Banking,Marketplace,No
+TXN-0034-002,CUST-0034,Customer 34,22,Canada,Jaipur,2024-05-27,Beauty,5,4146.61,0.13,18037.75,UPI,Website,No
+TXN-0034-003,CUST-0034,Customer 34,22,Canada,Jaipur,2024-05-20,Grocery,4,4226.76,0.04,16230.76,COD,Mobile App,No
+TXN-0034-004,CUST-0034,Customer 34,22,Canada,Jaipur,2024-12-01,Grocery,2,3234.69,0.15,5498.97,Net Banking,Marketplace,No
+TXN-0034-005,CUST-0034,Customer 34,22,Canada,Jaipur,2025-06-03,Toys,5,2503.36,0.2,10013.44,Net Banking,Marketplace,No
+TXN-0034-006,CUST-0034,Customer 34,22,Canada,Jaipur,2024-04-22,Sports,5,2565.27,0.22,10004.55,UPI,Store,No
+TXN-0034-007,CUST-0034,Customer 34,22,Canada,Jaipur,2024-09-28,Beauty,1,4730.66,0.04,4541.43,COD,Store,No
+TXN-0034-008,CUST-0034,Customer 34,22,Canada,Jaipur,2024-05-31,Beauty,1,4644.68,0.18,3808.64,Card,Website,No
+TXN-0034-009,CUST-0034,Customer 34,22,Canada,Jaipur,2025-03-27,Grocery,4,1338.74,0.17,4444.62,Wallet,Store,No
+TXN-0034-010,CUST-0034,Customer 34,22,Canada,Jaipur,2024-03-04,Home Decor,5,1777.63,0.08,8177.1,Wallet,Store,No
+TXN-0035-001,CUST-0035,Customer 35,38,USA,Pune,2024-12-16,Grocery,3,4939.1,0.05,14076.43,Card,Marketplace,No
+TXN-0035-002,CUST-0035,Customer 35,38,USA,Pune,2024-11-01,Beauty,3,6203.72,0.18,15261.15,Wallet,Marketplace,No
+TXN-0035-003,CUST-0035,Customer 35,38,USA,Pune,2025-05-06,Grocery,5,7479.55,0.2,29918.2,Net Banking,Marketplace,No
+TXN-0035-004,CUST-0035,Customer 35,38,USA,Pune,2024-05-04,Sports,4,6574.26,0.24,19985.75,Card,Marketplace,No
+TXN-0035-005,CUST-0035,Customer 35,38,USA,Pune,2024-02-13,Books,1,2868.95,0.11,2553.37,Net Banking,Store,No
+TXN-0035-006,CUST-0035,Customer 35,38,USA,Pune,2024-08-07,Beauty,5,2278.39,0.14,9797.08,Net Banking,Mobile App,No
+TXN-0035-007,CUST-0035,Customer 35,38,USA,Pune,2024-04-21,Beauty,2,548.51,0.23,844.71,Card,Mobile App,No
+TXN-0035-008,CUST-0035,Customer 35,38,USA,Pune,2024-02-23,Fashion,4,2742.8,0.12,9654.66,Card,Website,No
+TXN-0035-009,CUST-0035,Customer 35,38,USA,Pune,2024-06-10,Sports,4,3897.97,0.05,14812.29,Net Banking,Marketplace,No
+TXN-0035-010,CUST-0035,Customer 35,38,USA,Pune,2024-10-19,Electronics,1,5270.55,0.06,4954.32,UPI,Mobile App,No
+TXN-0035-011,CUST-0035,Customer 35,38,USA,Pune,2025-03-03,Home Decor,1,7977.8,0.1,7180.02,Wallet,Mobile App,No
+TXN-0036-001,CUST-0036,Customer 36,36,India,Delhi,2024-04-19,Grocery,3,3716.64,0.16,9365.93,COD,Store,No
+TXN-0036-002,CUST-0036,Customer 36,36,India,Delhi,2024-05-17,Toys,3,1663.57,0.03,4840.99,Card,Store,No
+TXN-0036-003,CUST-0036,Customer 36,36,India,Delhi,2024-09-20,Home Decor,1,5932.45,0.2,4745.96,COD,Mobile App,No
+TXN-0036-004,CUST-0036,Customer 36,36,India,Delhi,2024-06-28,Sports,4,4194.95,0.02,16444.2,UPI,Mobile App,No
+TXN-0036-005,CUST-0036,Customer 36,36,India,Delhi,2024-05-23,Toys,3,7496.23,0.0,22488.69,Wallet,Mobile App,No
+TXN-0036-006,CUST-0036,Customer 36,36,India,Delhi,2025-04-02,Books,3,2520.27,0.18,6199.86,UPI,Marketplace,No
+TXN-0036-007,CUST-0036,Customer 36,36,India,Delhi,2025-01-03,Beauty,1,5392.12,0.12,4745.07,Card,Store,No
+TXN-0037-001,CUST-0037,Customer 37,50,UK,Chandigarh,2024-10-29,Grocery,5,1883.67,0.24,7157.95,Wallet,Mobile App,No
+TXN-0037-002,CUST-0037,Customer 37,50,UK,Chandigarh,2025-04-10,Grocery,4,5660.23,0.23,17433.51,COD,Mobile App,No
+TXN-0037-003,CUST-0037,Customer 37,50,UK,Chandigarh,2024-09-10,Fashion,5,3656.97,0.18,14993.58,UPI,Website,No
+TXN-0037-004,CUST-0037,Customer 37,50,UK,Chandigarh,2024-03-04,Beauty,5,4362.78,0.04,20941.34,COD,Store,No
+TXN-0038-001,CUST-0038,Customer 38,25,USA,Chandigarh,2025-05-15,Fashion,5,3647.04,0.01,18052.85,Card,Store,No
+TXN-0038-002,CUST-0038,Customer 38,25,USA,Chandigarh,2025-04-12,Electronics,5,3779.67,0.2,15118.68,UPI,Store,No
+TXN-0038-003,CUST-0038,Customer 38,25,USA,Chandigarh,2024-09-17,Electronics,2,4689.74,0.01,9285.69,Net Banking,Website,No
+TXN-0038-004,CUST-0038,Customer 38,25,USA,Chandigarh,2024-03-02,Fashion,4,399.12,0.1,1436.83,Card,Store,No
+TXN-0038-005,CUST-0038,Customer 38,25,USA,Chandigarh,2025-01-18,Sports,4,6976.52,0.23,21487.68,Wallet,Website,No
+TXN-0038-006,CUST-0038,Customer 38,25,USA,Chandigarh,2024-05-16,Grocery,1,1551.02,0.13,1349.39,COD,Mobile App,No
+TXN-0038-007,CUST-0038,Customer 38,25,USA,Chandigarh,2024-08-16,Electronics,1,7831.15,0.12,6891.41,COD,Store,No
+TXN-0038-008,CUST-0038,Customer 38,25,USA,Chandigarh,2025-01-23,Beauty,2,3765.91,0.04,7230.55,Card,Website,No
+TXN-0038-009,CUST-0038,Customer 38,25,USA,Chandigarh,2024-02-02,Sports,5,6163.52,0.22,24037.73,UPI,Mobile App,No
+TXN-0038-010,CUST-0038,Customer 38,25,USA,Chandigarh,2024-07-30,Fashion,1,4812.46,0.11,4283.09,UPI,Mobile App,No
+TXN-0038-011,CUST-0038,Customer 38,25,USA,Chandigarh,2024-02-15,Sports,4,1989.56,0.05,7560.33,UPI,Mobile App,No
+TXN-0038-012,CUST-0038,Customer 38,25,USA,Chandigarh,2025-05-30,Books,2,6553.92,0.18,10748.43,Net Banking,Marketplace,No
+TXN-0039-001,CUST-0039,Customer 39,33,UK,Mumbai,2024-08-14,Sports,3,2309.96,0.14,5959.7,COD,Mobile App,No
+TXN-0039-002,CUST-0039,Customer 39,33,UK,Mumbai,2025-03-13,Toys,1,7782.48,0.24,5914.68,Wallet,Marketplace,No
+TXN-0039-003,CUST-0039,Customer 39,33,UK,Mumbai,2025-03-02,Sports,2,2504.12,0.05,4757.83,COD,Store,No
+TXN-0039-004,CUST-0039,Customer 39,33,UK,Mumbai,2024-09-03,Beauty,3,6881.7,0.04,19819.3,Wallet,Website,No
+TXN-0039-005,CUST-0039,Customer 39,33,UK,Mumbai,2025-02-26,Sports,5,4310.44,0.1,19396.98,Net Banking,Mobile App,No
+TXN-0039-006,CUST-0039,Customer 39,33,UK,Mumbai,2024-12-04,Fashion,4,6800.0,0.02,26656.0,Card,Website,No
+TXN-0039-007,CUST-0039,Customer 39,33,UK,Mumbai,2024-10-01,Sports,5,4882.94,0.22,19043.47,Card,Mobile App,No
+TXN-0039-008,CUST-0039,Customer 39,33,UK,Mumbai,2025-05-05,Beauty,3,2530.03,0.23,5844.37,Card,Mobile App,No
+TXN-0039-009,CUST-0039,Customer 39,33,UK,Mumbai,2024-04-30,Toys,2,5610.67,0.18,9201.5,Wallet,Mobile App,No
+TXN-0039-010,CUST-0039,Customer 39,33,UK,Mumbai,2024-11-25,Books,4,3810.07,0.16,12801.84,Net Banking,Marketplace,No
+TXN-0039-011,CUST-0039,Customer 39,33,UK,Mumbai,2025-01-03,Toys,4,924.07,0.25,2772.21,Wallet,Marketplace,No
+TXN-0040-001,CUST-0040,Customer 40,31,UK,Bengaluru,2024-02-16,Beauty,2,277.33,0.14,477.01,COD,Store,No
+TXN-0040-002,CUST-0040,Customer 40,31,UK,Bengaluru,2024-10-29,Home Decor,2,2739.44,0.09,4985.78,Card,Store,No
+TXN-0040-003,CUST-0040,Customer 40,31,UK,Bengaluru,2024-12-11,Books,4,7737.09,0.16,25996.62,Wallet,Store,No
+TXN-0040-004,CUST-0040,Customer 40,31,UK,Bengaluru,2024-06-21,Grocery,2,1248.67,0.14,2147.71,Card,Website,No
+TXN-0040-005,CUST-0040,Customer 40,31,UK,Bengaluru,2024-02-04,Fashion,1,6150.06,0.1,5535.05,Card,Website,No
+TXN-0040-006,CUST-0040,Customer 40,31,UK,Bengaluru,2024-06-03,Electronics,2,4120.0,0.09,7498.4,COD,Store,No
+TXN-0040-007,CUST-0040,Customer 40,31,UK,Bengaluru,2025-05-14,Electronics,1,4327.87,0.1,3895.08,UPI,Marketplace,No
+TXN-0040-008,CUST-0040,Customer 40,31,UK,Bengaluru,2024-10-20,Electronics,5,6533.28,0.17,27113.11,Card,Website,No
+TXN-0040-009,CUST-0040,Customer 40,31,UK,Bengaluru,2024-04-08,Home Decor,2,1656.67,0.13,2882.61,Net Banking,Marketplace,No
+TXN-0041-001,CUST-0041,Customer 41,43,India,Bengaluru,2025-04-15,Beauty,2,2504.8,0.21,3957.58,UPI,Website,No
+TXN-0041-002,CUST-0041,Customer 41,43,India,Bengaluru,2024-04-05,Sports,4,3110.78,0.12,10949.95,UPI,Mobile App,No
+TXN-0041-003,CUST-0041,Customer 41,43,India,Bengaluru,2024-03-25,Toys,4,5212.52,0.08,19182.07,UPI,Website,No
+TXN-0041-004,CUST-0041,Customer 41,43,India,Bengaluru,2024-08-23,Beauty,5,3882.68,0.01,19219.27,UPI,Marketplace,No
+TXN-0041-005,CUST-0041,Customer 41,43,India,Bengaluru,2024-02-03,Home Decor,3,272.92,0.05,777.82,Card,Store,No
+TXN-0041-006,CUST-0041,Customer 41,43,India,Bengaluru,2024-03-19,Books,2,4577.07,0.14,7872.56,Wallet,Marketplace,No
+TXN-0041-007,CUST-0041,Customer 41,43,India,Bengaluru,2025-01-28,Home Decor,1,4081.22,0.24,3101.73,UPI,Website,No
+TXN-0041-008,CUST-0041,Customer 41,43,India,Bengaluru,2025-03-23,Beauty,1,2823.65,0.19,2287.16,COD,Store,No
+TXN-0041-009,CUST-0041,Customer 41,43,India,Bengaluru,2024-11-30,Electronics,3,6300.85,0.11,16823.27,Card,Marketplace,No
+TXN-0042-001,CUST-0042,Customer 42,53,Canada,Pune,2025-01-24,Fashion,5,2468.73,0.06,11603.03,UPI,Website,No
+TXN-0042-002,CUST-0042,Customer 42,53,Canada,Pune,2024-10-01,Home Decor,4,5736.67,0.16,19275.21,Wallet,Marketplace,No
+TXN-0042-003,CUST-0042,Customer 42,53,Canada,Pune,2025-01-04,Fashion,1,190.78,0.08,175.52,Net Banking,Marketplace,No
+TXN-0042-004,CUST-0042,Customer 42,53,Canada,Pune,2024-04-14,Home Decor,1,1621.03,0.11,1442.72,COD,Store,No
+TXN-0042-005,CUST-0042,Customer 42,53,Canada,Pune,2024-04-15,Electronics,1,2928.23,0.02,2869.67,COD,Marketplace,No
+TXN-0043-001,CUST-0043,Customer 43,42,India,Bengaluru,2025-02-01,Fashion,5,7255.88,0.24,27572.34,COD,Mobile App,No
+TXN-0043-002,CUST-0043,Customer 43,42,India,Bengaluru,2025-01-24,Home Decor,2,2261.01,0.07,4205.48,Card,Website,No
+TXN-0043-003,CUST-0043,Customer 43,42,India,Bengaluru,2024-06-20,Sports,3,3455.65,0.12,9122.92,UPI,Marketplace,No
+TXN-0043-004,CUST-0043,Customer 43,42,India,Bengaluru,2024-09-14,Beauty,4,4811.38,0.05,18283.24,UPI,Mobile App,No
+TXN-0043-005,CUST-0043,Customer 43,42,India,Bengaluru,2024-11-07,Electronics,4,2757.91,0.16,9266.58,Net Banking,Store,No
+TXN-0043-006,CUST-0043,Customer 43,42,India,Bengaluru,2024-12-08,Sports,5,1218.58,0.08,5605.47,Card,Store,No
+TXN-0043-007,CUST-0043,Customer 43,42,India,Bengaluru,2024-11-17,Home Decor,4,7754.49,0.07,28846.7,Wallet,Mobile App,No
+TXN-0043-008,CUST-0043,Customer 43,42,India,Bengaluru,2024-11-29,Sports,3,6559.48,0.1,17710.6,UPI,Mobile App,No
+TXN-0043-009,CUST-0043,Customer 43,42,India,Bengaluru,2024-07-03,Electronics,4,7552.35,0.05,28698.93,Net Banking,Website,No
+TXN-0044-001,CUST-0044,Customer 44,44,Canada,Mumbai,2024-09-04,Books,2,5764.61,0.2,9223.38,UPI,Store,No
+TXN-0044-002,CUST-0044,Customer 44,44,Canada,Mumbai,2025-05-05,Sports,5,4126.91,0.23,15888.6,Wallet,Website,No
+TXN-0044-003,CUST-0044,Customer 44,44,Canada,Mumbai,2025-01-03,Fashion,1,6186.29,0.16,5196.48,Net Banking,Mobile App,No
+TXN-0044-004,CUST-0044,Customer 44,44,Canada,Mumbai,2024-02-15,Sports,3,7730.88,0.11,20641.45,UPI,Website,No
+TXN-0044-005,CUST-0044,Customer 44,44,Canada,Mumbai,2024-09-21,Beauty,5,6012.8,0.14,25855.04,COD,Mobile App,No
+TXN-0044-006,CUST-0044,Customer 44,44,Canada,Mumbai,2025-04-01,Grocery,4,3785.05,0.17,12566.37,COD,Mobile App,No
+TXN-0044-007,CUST-0044,Customer 44,44,Canada,Mumbai,2024-12-19,Electronics,4,970.71,0.1,3494.56,UPI,Website,No
+TXN-0045-001,CUST-0045,Customer 45,27,UK,Bengaluru,2025-04-11,Beauty,5,3940.97,0.12,17340.27,Wallet,Store,No
+TXN-0045-002,CUST-0045,Customer 45,27,UK,Bengaluru,2024-11-22,Fashion,3,500.76,0.18,1231.87,UPI,Marketplace,No
+TXN-0045-003,CUST-0045,Customer 45,27,UK,Bengaluru,2024-04-21,Home Decor,2,4200.55,0.14,7224.95,Net Banking,Store,No
+TXN-0045-004,CUST-0045,Customer 45,27,UK,Bengaluru,2025-04-18,Beauty,4,5093.62,0.05,19355.76,Wallet,Store,No
+TXN-0045-005,CUST-0045,Customer 45,27,UK,Bengaluru,2024-01-30,Beauty,4,4798.79,0.1,17275.64,Card,Mobile App,No
+TXN-0045-006,CUST-0045,Customer 45,27,UK,Bengaluru,2024-10-12,Fashion,5,948.75,0.22,3700.12,Card,Marketplace,No
+TXN-0045-007,CUST-0045,Customer 45,27,UK,Bengaluru,2024-11-29,Beauty,4,1044.55,0.17,3467.91,Wallet,Marketplace,No
+TXN-0045-008,CUST-0045,Customer 45,27,UK,Bengaluru,2025-02-01,Sports,5,1046.72,0.09,4762.58,Wallet,Mobile App,No
+TXN-0046-001,CUST-0046,Customer 46,37,Australia,Jaipur,2024-05-17,Grocery,1,2022.8,0.03,1962.12,Net Banking,Mobile App,No
+TXN-0046-002,CUST-0046,Customer 46,37,Australia,Jaipur,2025-02-01,Sports,5,1232.26,0.1,5545.17,Card,Store,No
+TXN-0046-003,CUST-0046,Customer 46,37,Australia,Jaipur,2024-06-26,Home Decor,4,2417.35,0.05,9185.93,Wallet,Website,No
+TXN-0046-004,CUST-0046,Customer 46,37,Australia,Jaipur,2025-01-02,Electronics,4,1221.8,0.2,3909.76,COD,Store,No
+TXN-0047-001,CUST-0047,Customer 47,44,Canada,Pune,2025-05-15,Home Decor,1,4588.37,0.2,3670.7,Card,Marketplace,No
+TXN-0047-002,CUST-0047,Customer 47,44,Canada,Pune,2024-02-03,Books,2,4370.23,0.04,8390.84,Wallet,Store,No
+TXN-0047-003,CUST-0047,Customer 47,44,Canada,Pune,2024-04-25,Fashion,3,6234.64,0.21,14776.1,Net Banking,Website,No
+TXN-0047-004,CUST-0047,Customer 47,44,Canada,Pune,2025-03-27,Beauty,4,953.97,0.21,3014.55,Card,Marketplace,No
+TXN-0047-005,CUST-0047,Customer 47,44,Canada,Pune,2024-02-03,Toys,3,2886.33,0.2,6927.19,Wallet,Website,No
+TXN-0047-006,CUST-0047,Customer 47,44,Canada,Pune,2024-08-30,Beauty,5,5559.7,0.22,21682.83,COD,Store,No
+TXN-0047-007,CUST-0047,Customer 47,44,Canada,Pune,2024-06-18,Home Decor,2,6536.21,0.2,10457.94,COD,Marketplace,No
+TXN-0047-008,CUST-0047,Customer 47,44,Canada,Pune,2024-10-14,Home Decor,3,7835.15,0.07,21860.07,COD,Marketplace,No
+TXN-0047-009,CUST-0047,Customer 47,44,Canada,Pune,2024-04-07,Home Decor,4,7362.33,0.25,22086.99,Card,Mobile App,No
+TXN-0047-010,CUST-0047,Customer 47,44,Canada,Pune,2024-09-12,Home Decor,3,6653.58,0.19,16168.2,Wallet,Store,No
+TXN-0048-001,CUST-0048,Customer 48,27,Australia,Chandigarh,2025-02-28,Sports,4,742.8,0.2,2376.96,UPI,Store,No
+TXN-0048-002,CUST-0048,Customer 48,27,Australia,Chandigarh,2024-10-11,Grocery,4,7609.49,0.08,28002.92,UPI,Website,No
+TXN-0048-003,CUST-0048,Customer 48,27,Australia,Chandigarh,2025-04-14,Grocery,1,6396.07,0.1,5756.46,Wallet,Mobile App,No
+TXN-0048-004,CUST-0048,Customer 48,27,Australia,Chandigarh,2025-05-21,Books,3,6652.5,0.08,18360.9,COD,Mobile App,No
+TXN-0048-005,CUST-0048,Customer 48,27,Australia,Chandigarh,2025-05-11,Grocery,1,510.65,0.16,428.95,Wallet,Website,No
+TXN-0048-006,CUST-0048,Customer 48,27,Australia,Chandigarh,2024-05-07,Home Decor,4,3733.67,0.25,11201.01,Wallet,Mobile App,No
+TXN-0048-007,CUST-0048,Customer 48,27,Australia,Chandigarh,2024-05-15,Books,2,7014.22,0.22,10942.18,UPI,Marketplace,No
+TXN-0049-001,CUST-0049,Customer 49,34,India,Bengaluru,2024-02-23,Sports,3,5849.01,0.19,14213.09,Wallet,Website,No
+TXN-0049-002,CUST-0049,Customer 49,34,India,Bengaluru,2024-04-07,Electronics,2,3892.93,0.03,7552.28,Card,Store,No
+TXN-0049-003,CUST-0049,Customer 49,34,India,Bengaluru,2024-01-10,Electronics,3,6564.31,0.25,14769.7,Wallet,Mobile App,No
+TXN-0049-004,CUST-0049,Customer 49,34,India,Bengaluru,2025-05-04,Fashion,2,3157.1,0.18,5177.64,UPI,Website,No
+TXN-0049-005,CUST-0049,Customer 49,34,India,Bengaluru,2024-11-16,Grocery,3,1226.46,0.19,2980.3,Card,Mobile App,No
+TXN-0050-001,CUST-0050,Customer 50,22,Australia,Jaipur,2024-06-17,Toys,3,5821.09,0.16,14669.15,Card,Store,No
+TXN-0050-002,CUST-0050,Customer 50,22,Australia,Jaipur,2025-03-29,Beauty,1,7188.25,0.04,6900.72,UPI,Store,No
+TXN-0050-003,CUST-0050,Customer 50,22,Australia,Jaipur,2024-12-25,Sports,3,6359.95,0.06,17935.06,UPI,Mobile App,No
+TXN-0051-001,CUST-0051,Customer 51,53,Australia,Jaipur,2024-10-18,Electronics,3,1762.75,0.15,4495.01,Card,Store,No
+TXN-0051-002,CUST-0051,Customer 51,53,Australia,Jaipur,2024-10-29,Electronics,2,4034.87,0.03,7827.65,Wallet,Website,No
+TXN-0051-003,CUST-0051,Customer 51,53,Australia,Jaipur,2024-01-13,Grocery,3,1186.07,0.22,2775.4,COD,Store,No
+TXN-0051-004,CUST-0051,Customer 51,53,Australia,Jaipur,2025-01-09,Home Decor,4,7642.46,0.19,24761.57,UPI,Website,No
+TXN-0051-005,CUST-0051,Customer 51,53,Australia,Jaipur,2024-01-15,Books,2,462.64,0.02,906.77,Wallet,Marketplace,No
+TXN-0051-006,CUST-0051,Customer 51,53,Australia,Jaipur,2025-05-28,Sports,4,5659.21,0.02,22184.1,COD,Mobile App,No
+TXN-0051-007,CUST-0051,Customer 51,53,Australia,Jaipur,2024-10-11,Fashion,3,770.32,0.23,1779.44,Card,Marketplace,No
+TXN-0051-008,CUST-0051,Customer 51,53,Australia,Jaipur,2025-02-04,Fashion,3,5634.61,0.18,13861.14,Card,Website,No
+TXN-0051-009,CUST-0051,Customer 51,53,Australia,Jaipur,2024-09-07,Fashion,4,1060.49,0.15,3605.67,UPI,Marketplace,No
+TXN-0051-010,CUST-0051,Customer 51,53,Australia,Jaipur,2024-06-28,Fashion,1,5707.02,0.18,4679.76,Card,Store,No
+TXN-0051-011,CUST-0051,Customer 51,53,Australia,Jaipur,2024-12-21,Books,2,3069.18,0.19,4972.07,Net Banking,Website,No
+TXN-0051-012,CUST-0051,Customer 51,53,Australia,Jaipur,2024-01-31,Grocery,4,2285.05,0.02,8957.4,COD,Website,No
+TXN-0052-001,CUST-0052,Customer 52,49,Canada,Jaipur,2024-02-26,Toys,5,1460.02,0.04,7008.1,UPI,Website,No
+TXN-0052-002,CUST-0052,Customer 52,49,Canada,Jaipur,2024-08-21,Electronics,1,6890.71,0.0,6890.71,UPI,Store,No
+TXN-0052-003,CUST-0052,Customer 52,49,Canada,Jaipur,2025-01-07,Sports,2,1554.84,0.24,2363.36,UPI,Store,No
+TXN-0052-004,CUST-0052,Customer 52,49,Canada,Jaipur,2024-08-17,Grocery,2,3417.61,0.18,5604.88,Net Banking,Website,No
+TXN-0052-005,CUST-0052,Customer 52,49,Canada,Jaipur,2025-01-16,Fashion,5,5435.61,0.01,26906.27,Card,Website,No
+TXN-0052-006,CUST-0052,Customer 52,49,Canada,Jaipur,2025-02-14,Fashion,4,6948.35,0.19,22512.65,Net Banking,Marketplace,No
+TXN-0052-007,CUST-0052,Customer 52,49,Canada,Jaipur,2024-03-29,Toys,1,3046.02,0.07,2832.8,Net Banking,Mobile App,No
+TXN-0052-008,CUST-0052,Customer 52,49,Canada,Jaipur,2025-04-20,Grocery,5,7779.08,0.25,29171.55,Card,Mobile App,No
+TXN-0053-001,CUST-0053,Customer 53,27,India,Pune,2024-08-26,Grocery,1,7615.27,0.0,7615.27,Wallet,Marketplace,No
+TXN-0053-002,CUST-0053,Customer 53,27,India,Pune,2024-04-16,Beauty,5,7867.46,0.1,35403.57,UPI,Mobile App,No
+TXN-0053-003,CUST-0053,Customer 53,27,India,Pune,2024-10-13,Fashion,1,7382.0,0.22,5757.96,COD,Store,No
+TXN-0054-001,CUST-0054,Customer 54,41,Canada,Chandigarh,2024-04-07,Home Decor,4,737.42,0.14,2536.72,Wallet,Mobile App,No
+TXN-0054-002,CUST-0054,Customer 54,41,Canada,Chandigarh,2024-08-30,Books,3,6829.67,0.23,15776.54,Wallet,Marketplace,No
+TXN-0054-003,CUST-0054,Customer 54,41,Canada,Chandigarh,2024-11-21,Toys,3,1983.85,0.24,4523.18,Card,Website,No
+TXN-0054-004,CUST-0054,Customer 54,41,Canada,Chandigarh,2024-06-08,Fashion,2,3679.1,0.08,6769.54,UPI,Marketplace,No
+TXN-0055-001,CUST-0055,Customer 55,31,Canada,Bengaluru,2024-09-28,Fashion,1,1387.28,0.17,1151.44,COD,Website,No
+TXN-0055-002,CUST-0055,Customer 55,31,Canada,Bengaluru,2024-08-08,Grocery,2,866.02,0.06,1628.12,Net Banking,Store,No
+TXN-0055-003,CUST-0055,Customer 55,31,Canada,Bengaluru,2024-02-20,Books,3,6587.7,0.04,18972.58,Wallet,Store,No
+TXN-0055-004,CUST-0055,Customer 55,31,Canada,Bengaluru,2024-09-12,Fashion,4,949.97,0.2,3039.9,UPI,Website,No
+TXN-0055-005,CUST-0055,Customer 55,31,Canada,Bengaluru,2024-03-04,Beauty,2,1705.34,0.1,3069.61,UPI,Marketplace,No
+TXN-0055-006,CUST-0055,Customer 55,31,Canada,Bengaluru,2024-03-17,Electronics,1,1702.34,0.16,1429.97,Card,Website,No
+TXN-0055-007,CUST-0055,Customer 55,31,Canada,Bengaluru,2024-12-05,Fashion,1,7546.9,0.01,7471.43,COD,Store,No
+TXN-0055-008,CUST-0055,Customer 55,31,Canada,Bengaluru,2025-02-08,Toys,1,3154.43,0.11,2807.44,Net Banking,Mobile App,No
+TXN-0055-009,CUST-0055,Customer 55,31,Canada,Bengaluru,2024-07-10,Books,3,3651.19,0.04,10515.43,COD,Mobile App,No
+TXN-0055-010,CUST-0055,Customer 55,31,Canada,Bengaluru,2024-10-29,Toys,4,7079.81,0.12,24920.93,UPI,Marketplace,No
+TXN-0056-001,CUST-0056,Customer 56,42,USA,Pune,2024-09-12,Electronics,4,6288.04,0.09,22888.47,COD,Store,No
+TXN-0056-002,CUST-0056,Customer 56,42,USA,Pune,2024-12-18,Grocery,4,2272.92,0.01,9000.76,COD,Mobile App,No
+TXN-0056-003,CUST-0056,Customer 56,42,USA,Pune,2024-01-31,Books,1,6497.93,0.12,5718.18,Net Banking,Mobile App,No
+TXN-0056-004,CUST-0056,Customer 56,42,USA,Pune,2024-06-12,Fashion,2,5306.39,0.07,9869.89,UPI,Mobile App,No
+TXN-0056-005,CUST-0056,Customer 56,42,USA,Pune,2025-02-01,Grocery,2,1532.39,0.15,2605.06,Net Banking,Website,No
+TXN-0056-006,CUST-0056,Customer 56,42,USA,Pune,2024-12-26,Home Decor,5,7594.69,0.21,29999.03,Wallet,Marketplace,No
+TXN-0057-001,CUST-0057,Customer 57,29,Canada,Delhi,2024-02-27,Beauty,5,1867.65,0.13,8124.28,UPI,Marketplace,No
+TXN-0057-002,CUST-0057,Customer 57,29,Canada,Delhi,2024-07-25,Home Decor,3,5777.96,0.23,13347.09,Net Banking,Website,No
+TXN-0057-003,CUST-0057,Customer 57,29,Canada,Delhi,2024-01-23,Home Decor,5,5681.87,0.04,27272.98,UPI,Marketplace,No
+TXN-0057-004,CUST-0057,Customer 57,29,Canada,Delhi,2024-03-15,Grocery,4,4750.23,0.08,17480.85,Net Banking,Mobile App,No
+TXN-0058-001,CUST-0058,Customer 58,28,Canada,Hyderabad,2024-11-20,Home Decor,5,5594.45,0.23,21538.63,Net Banking,Mobile App,No
+TXN-0058-002,CUST-0058,Customer 58,28,Canada,Hyderabad,2024-06-28,Sports,3,5911.86,0.07,16494.09,Card,Website,No
+TXN-0058-003,CUST-0058,Customer 58,28,Canada,Hyderabad,2025-02-04,Electronics,2,4878.75,0.23,7513.28,COD,Mobile App,No
+TXN-0058-004,CUST-0058,Customer 58,28,Canada,Hyderabad,2024-04-16,Toys,2,2749.67,0.02,5389.35,Net Banking,Marketplace,No
+TXN-0058-005,CUST-0058,Customer 58,28,Canada,Hyderabad,2024-06-20,Fashion,3,3656.04,0.07,10200.35,Card,Website,No
+TXN-0058-006,CUST-0058,Customer 58,28,Canada,Hyderabad,2024-12-24,Books,1,5805.25,0.01,5747.2,Wallet,Store,No
+TXN-0058-007,CUST-0058,Customer 58,28,Canada,Hyderabad,2024-06-19,Sports,4,7071.9,0.09,25741.72,Wallet,Website,No
+TXN-0058-008,CUST-0058,Customer 58,28,Canada,Hyderabad,2025-05-05,Beauty,2,3692.61,0.2,5908.18,UPI,Marketplace,No
+TXN-0058-009,CUST-0058,Customer 58,28,Canada,Hyderabad,2024-01-21,Grocery,3,7620.55,0.02,22404.42,Card,Store,No
+TXN-0058-010,CUST-0058,Customer 58,28,Canada,Hyderabad,2024-06-13,Fashion,5,7543.4,0.24,28664.92,Net Banking,Store,No
+TXN-0059-001,CUST-0059,Customer 59,19,Canada,Chandigarh,2025-03-20,Home Decor,1,944.87,0.05,897.63,Card,Store,No
+TXN-0059-002,CUST-0059,Customer 59,19,Canada,Chandigarh,2024-09-28,Books,3,2014.75,0.01,5983.81,COD,Store,No
+TXN-0059-003,CUST-0059,Customer 59,19,Canada,Chandigarh,2024-06-06,Electronics,3,179.95,0.02,529.05,COD,Store,No
+TXN-0059-004,CUST-0059,Customer 59,19,Canada,Chandigarh,2024-07-23,Fashion,1,1774.58,0.16,1490.65,UPI,Store,No
+TXN-0059-005,CUST-0059,Customer 59,19,Canada,Chandigarh,2024-04-28,Books,4,3846.91,0.22,12002.36,Net Banking,Website,No
+TXN-0060-001,CUST-0060,Customer 60,59,Australia,Pune,2025-01-14,Sports,3,1614.68,0.01,4795.6,Wallet,Store,No
+TXN-0060-002,CUST-0060,Customer 60,59,Australia,Pune,2024-09-26,Beauty,3,4579.34,0.04,13188.5,UPI,Website,No
+TXN-0060-003,CUST-0060,Customer 60,59,Australia,Pune,2024-12-18,Sports,5,1935.98,0.02,9486.3,Wallet,Store,No
+TXN-0060-004,CUST-0060,Customer 60,59,Australia,Pune,2025-05-01,Beauty,4,2495.99,0.1,8985.56,UPI,Mobile App,No
+TXN-0060-005,CUST-0060,Customer 60,59,Australia,Pune,2024-05-03,Toys,2,7600.13,0.04,14592.25,Card,Mobile App,No
+TXN-0061-001,CUST-0061,Customer 61,26,India,Pune,2025-03-21,Beauty,2,6697.75,0.06,12591.77,UPI,Website,No
+TXN-0061-002,CUST-0061,Customer 61,26,India,Pune,2025-02-01,Sports,5,2710.1,0.07,12601.96,Wallet,Website,No
+TXN-0061-003,CUST-0061,Customer 61,26,India,Pune,2025-03-05,Fashion,4,1324.69,0.14,4556.93,COD,Website,No
+TXN-0061-004,CUST-0061,Customer 61,26,India,Pune,2024-04-18,Fashion,3,6959.68,0.22,16285.65,Wallet,Marketplace,No
+TXN-0062-001,CUST-0062,Customer 62,42,Canada,Jaipur,2025-04-29,Electronics,2,2312.0,0.04,4439.04,COD,Store,No
+TXN-0062-002,CUST-0062,Customer 62,42,Canada,Jaipur,2024-02-09,Sports,3,5570.53,0.01,16544.47,Wallet,Marketplace,No
+TXN-0062-003,CUST-0062,Customer 62,42,Canada,Jaipur,2025-01-16,Electronics,3,6566.48,0.08,18123.48,Net Banking,Store,No
+TXN-0062-004,CUST-0062,Customer 62,42,Canada,Jaipur,2024-04-10,Beauty,2,2508.77,0.19,4064.21,Net Banking,Marketplace,No
+TXN-0062-005,CUST-0062,Customer 62,42,Canada,Jaipur,2025-03-02,Fashion,2,3617.48,0.23,5570.92,Wallet,Store,No
+TXN-0062-006,CUST-0062,Customer 62,42,Canada,Jaipur,2025-01-17,Electronics,5,6363.2,0.02,31179.68,COD,Store,No
+TXN-0062-007,CUST-0062,Customer 62,42,Canada,Jaipur,2024-05-18,Electronics,2,1663.19,0.21,2627.84,UPI,Mobile App,No
+TXN-0062-008,CUST-0062,Customer 62,42,Canada,Jaipur,2024-02-03,Toys,1,7356.54,0.18,6032.36,Net Banking,Marketplace,No
+TXN-0062-009,CUST-0062,Customer 62,42,Canada,Jaipur,2025-04-20,Sports,1,5497.22,0.06,5167.39,Wallet,Store,No
+TXN-0062-010,CUST-0062,Customer 62,42,Canada,Jaipur,2024-06-30,Toys,5,4477.97,0.09,20374.76,Net Banking,Website,No
+TXN-0062-011,CUST-0062,Customer 62,42,Canada,Jaipur,2024-10-18,Electronics,4,539.76,0.21,1705.64,Card,Mobile App,No
+TXN-0062-012,CUST-0062,Customer 62,42,Canada,Jaipur,2024-08-18,Beauty,3,5264.96,0.13,13741.55,UPI,Store,No
+TXN-0063-001,CUST-0063,Customer 63,26,USA,Jaipur,2024-08-17,Books,5,6469.92,0.08,29761.63,Net Banking,Store,No
+TXN-0063-002,CUST-0063,Customer 63,26,USA,Jaipur,2025-01-20,Grocery,4,2128.19,0.12,7491.23,COD,Store,No
+TXN-0063-003,CUST-0063,Customer 63,26,USA,Jaipur,2024-04-14,Electronics,5,7995.52,0.24,30382.98,Net Banking,Marketplace,No
+TXN-0064-001,CUST-0064,Customer 64,37,India,Pune,2024-12-10,Books,3,6912.71,0.07,19286.46,Net Banking,Mobile App,No
+TXN-0064-002,CUST-0064,Customer 64,37,India,Pune,2024-06-02,Beauty,1,6472.62,0.2,5178.1,COD,Store,No
+TXN-0064-003,CUST-0064,Customer 64,37,India,Pune,2024-11-23,Home Decor,1,5294.89,0.25,3971.17,Net Banking,Store,No
+TXN-0064-004,CUST-0064,Customer 64,37,India,Pune,2025-02-18,Sports,1,4726.74,0.25,3545.05,Card,Marketplace,No
+TXN-0065-001,CUST-0065,Customer 65,32,Australia,Chandigarh,2025-01-02,Books,2,6749.01,0.22,10528.46,Card,Marketplace,No
+TXN-0065-002,CUST-0065,Customer 65,32,Australia,Chandigarh,2024-04-09,Toys,2,5966.21,0.18,9784.58,COD,Mobile App,No
+TXN-0065-003,CUST-0065,Customer 65,32,Australia,Chandigarh,2024-12-09,Fashion,2,2938.97,0.19,4761.13,Net Banking,Store,No
+TXN-0065-004,CUST-0065,Customer 65,32,Australia,Chandigarh,2024-12-05,Grocery,3,4746.73,0.12,12531.37,UPI,Store,No
+TXN-0065-005,CUST-0065,Customer 65,32,Australia,Chandigarh,2024-02-24,Fashion,4,7131.99,0.13,24819.33,Wallet,Marketplace,No
+TXN-0065-006,CUST-0065,Customer 65,32,Australia,Chandigarh,2025-02-27,Electronics,2,1228.32,0.05,2333.81,Wallet,Store,No
+TXN-0065-007,CUST-0065,Customer 65,32,Australia,Chandigarh,2024-05-26,Grocery,2,6264.69,0.12,11025.85,Card,Marketplace,No
+TXN-0065-008,CUST-0065,Customer 65,32,Australia,Chandigarh,2024-02-29,Electronics,4,2297.19,0.19,7442.9,Card,Mobile App,No
+TXN-0065-009,CUST-0065,Customer 65,32,Australia,Chandigarh,2025-05-16,Fashion,2,4973.67,0.16,8355.77,Wallet,Store,No
+TXN-0065-010,CUST-0065,Customer 65,32,Australia,Chandigarh,2025-05-03,Sports,1,446.14,0.05,423.83,Net Banking,Website,No
+TXN-0066-001,CUST-0066,Customer 66,38,Australia,Mumbai,2024-01-05,Beauty,2,5594.17,0.09,10181.39,Card,Website,No
+TXN-0066-002,CUST-0066,Customer 66,38,Australia,Mumbai,2025-01-27,Books,2,662.5,0.01,1311.75,Net Banking,Store,No
+TXN-0066-003,CUST-0066,Customer 66,38,Australia,Mumbai,2024-12-11,Sports,2,2840.45,0.23,4374.29,Net Banking,Mobile App,No
+TXN-0067-001,CUST-0067,Customer 67,28,Canada,Delhi,2024-08-17,Home Decor,2,5912.5,0.15,10051.25,Card,Website,No
+TXN-0067-002,CUST-0067,Customer 67,28,Canada,Delhi,2025-01-10,Electronics,4,7030.87,0.06,26436.07,COD,Website,No
+TXN-0067-003,CUST-0067,Customer 67,28,Canada,Delhi,2024-02-19,Fashion,1,528.65,0.03,512.79,Wallet,Store,No
+TXN-0067-004,CUST-0067,Customer 67,28,Canada,Delhi,2024-05-06,Books,4,5659.67,0.05,21506.75,UPI,Marketplace,No
+TXN-0067-005,CUST-0067,Customer 67,28,Canada,Delhi,2025-03-06,Fashion,5,2269.32,0.15,9644.61,Card,Store,No
+TXN-0067-006,CUST-0067,Customer 67,28,Canada,Delhi,2024-04-17,Fashion,3,1045.0,0.03,3040.95,Card,Mobile App,No
+TXN-0068-001,CUST-0068,Customer 68,34,Australia,Mumbai,2025-02-23,Books,2,459.33,0.12,808.42,Card,Store,No
+TXN-0068-002,CUST-0068,Customer 68,34,Australia,Mumbai,2024-12-04,Beauty,1,250.08,0.02,245.08,UPI,Store,No
+TXN-0068-003,CUST-0068,Customer 68,34,Australia,Mumbai,2024-06-01,Fashion,5,739.13,0.18,3030.43,Net Banking,Mobile App,No
+TXN-0068-004,CUST-0068,Customer 68,34,Australia,Mumbai,2025-04-12,Books,3,3794.58,0.02,11156.07,Card,Website,No
+TXN-0068-005,CUST-0068,Customer 68,34,Australia,Mumbai,2024-10-24,Grocery,3,3494.06,0.03,10167.71,UPI,Website,No
+TXN-0068-006,CUST-0068,Customer 68,34,Australia,Mumbai,2024-05-21,Home Decor,3,2956.59,0.11,7894.1,COD,Marketplace,No
+TXN-0068-007,CUST-0068,Customer 68,34,Australia,Mumbai,2024-04-05,Grocery,3,1585.52,0.1,4280.9,Wallet,Marketplace,No
+TXN-0068-008,CUST-0068,Customer 68,34,Australia,Mumbai,2025-01-29,Toys,4,5243.44,0.2,16779.01,UPI,Mobile App,No
+TXN-0069-001,CUST-0069,Customer 69,21,USA,Delhi,2025-05-09,Toys,2,4948.89,0.19,8017.2,COD,Website,No
+TXN-0069-002,CUST-0069,Customer 69,21,USA,Delhi,2024-05-13,Toys,4,1036.56,0.1,3731.62,UPI,Website,No
+TXN-0069-003,CUST-0069,Customer 69,21,USA,Delhi,2024-09-24,Grocery,1,5680.86,0.17,4715.11,COD,Mobile App,No
+TXN-0069-004,CUST-0069,Customer 69,21,USA,Delhi,2024-12-12,Fashion,4,5344.45,0.06,20095.13,Net Banking,Store,No
+TXN-0069-005,CUST-0069,Customer 69,21,USA,Delhi,2024-06-01,Electronics,1,5200.68,0.04,4992.65,Wallet,Store,No
+TXN-0069-006,CUST-0069,Customer 69,21,USA,Delhi,2024-06-18,Fashion,4,2666.98,0.08,9814.49,Net Banking,Website,No
+TXN-0069-007,CUST-0069,Customer 69,21,USA,Delhi,2025-06-03,Beauty,5,5200.04,0.1,23400.18,Card,Website,No
+TXN-0069-008,CUST-0069,Customer 69,21,USA,Delhi,2025-04-15,Toys,5,3667.57,0.21,14486.9,Wallet,Marketplace,No
+TXN-0069-009,CUST-0069,Customer 69,21,USA,Delhi,2024-05-01,Toys,1,955.75,0.1,860.18,COD,Website,No
+TXN-0070-001,CUST-0070,Customer 70,23,Australia,Jaipur,2025-06-04,Beauty,4,7610.29,0.09,27701.46,UPI,Mobile App,No
+TXN-0070-002,CUST-0070,Customer 70,23,Australia,Jaipur,2025-04-10,Grocery,5,6174.22,0.15,26240.44,Net Banking,Store,No
+TXN-0070-003,CUST-0070,Customer 70,23,Australia,Jaipur,2024-04-26,Fashion,2,167.25,0.09,304.4,Net Banking,Marketplace,No
+TXN-0070-004,CUST-0070,Customer 70,23,Australia,Jaipur,2024-04-18,Electronics,2,4015.51,0.21,6344.51,Wallet,Website,No
+TXN-0070-005,CUST-0070,Customer 70,23,Australia,Jaipur,2024-09-17,Beauty,2,1097.85,0.21,1734.6,Card,Store,No
+TXN-0070-006,CUST-0070,Customer 70,23,Australia,Jaipur,2024-07-14,Grocery,1,6093.62,0.01,6032.68,COD,Website,No
+TXN-0070-007,CUST-0070,Customer 70,23,Australia,Jaipur,2025-04-06,Toys,5,7656.09,0.03,37132.04,Wallet,Website,No
+TXN-0071-001,CUST-0071,Customer 71,51,India,Jaipur,2025-05-09,Home Decor,5,1513.15,0.2,6052.6,UPI,Store,No
+TXN-0071-002,CUST-0071,Customer 71,51,India,Jaipur,2024-11-25,Sports,4,7839.08,0.23,24144.37,Card,Marketplace,No
+TXN-0071-003,CUST-0071,Customer 71,51,India,Jaipur,2025-02-11,Grocery,3,3704.84,0.03,10781.08,Wallet,Marketplace,No
+TXN-0071-004,CUST-0071,Customer 71,51,India,Jaipur,2024-11-17,Beauty,2,1796.24,0.18,2945.83,Net Banking,Mobile App,No
+TXN-0071-005,CUST-0071,Customer 71,51,India,Jaipur,2024-07-01,Grocery,1,6122.08,0.14,5264.99,COD,Store,No
+TXN-0071-006,CUST-0071,Customer 71,51,India,Jaipur,2024-10-19,Sports,1,4253.43,0.01,4210.9,Card,Website,No
+TXN-0071-007,CUST-0071,Customer 71,51,India,Jaipur,2024-02-27,Beauty,3,6038.95,0.04,17392.18,Net Banking,Marketplace,No
+TXN-0071-008,CUST-0071,Customer 71,51,India,Jaipur,2024-05-29,Electronics,3,1751.41,0.14,4518.64,Net Banking,Store,No
+TXN-0071-009,CUST-0071,Customer 71,51,India,Jaipur,2024-04-14,Beauty,5,3202.76,0.13,13932.01,Net Banking,Website,No
+TXN-0072-001,CUST-0072,Customer 72,42,Canada,Pune,2024-02-25,Electronics,3,1744.23,0.22,4081.5,Wallet,Mobile App,No
+TXN-0072-002,CUST-0072,Customer 72,42,Canada,Pune,2025-01-11,Beauty,2,2459.3,0.04,4721.86,UPI,Mobile App,No
+TXN-0072-003,CUST-0072,Customer 72,42,Canada,Pune,2024-06-26,Fashion,4,468.98,0.07,1744.61,Net Banking,Mobile App,No
+TXN-0072-004,CUST-0072,Customer 72,42,Canada,Pune,2024-06-13,Books,1,2744.92,0.18,2250.83,Card,Website,No
+TXN-0072-005,CUST-0072,Customer 72,42,Canada,Pune,2024-06-06,Grocery,5,549.22,0.23,2114.5,COD,Marketplace,No
+TXN-0072-006,CUST-0072,Customer 72,42,Canada,Pune,2025-05-17,Grocery,1,6304.65,0.08,5800.28,Card,Mobile App,No
+TXN-0072-007,CUST-0072,Customer 72,42,Canada,Pune,2024-03-10,Home Decor,4,4413.18,0.1,15887.45,Net Banking,Mobile App,No
+TXN-0072-008,CUST-0072,Customer 72,42,Canada,Pune,2024-08-06,Grocery,3,2982.26,0.05,8499.44,COD,Store,No
+TXN-0073-001,CUST-0073,Customer 73,53,India,Delhi,2025-04-01,Beauty,5,7361.07,0.06,34597.03,UPI,Marketplace,No
+TXN-0073-002,CUST-0073,Customer 73,53,India,Delhi,2025-01-25,Fashion,4,2164.24,0.18,7098.71,UPI,Marketplace,No
+TXN-0073-003,CUST-0073,Customer 73,53,India,Delhi,2025-06-04,Toys,4,494.24,0.22,1542.03,Card,Marketplace,No
+TXN-0073-004,CUST-0073,Customer 73,53,India,Delhi,2024-03-25,Fashion,2,7777.29,0.19,12599.21,COD,Website,No
+TXN-0073-005,CUST-0073,Customer 73,53,India,Delhi,2024-03-08,Beauty,2,6939.86,0.11,12352.95,UPI,Mobile App,No
+TXN-0073-006,CUST-0073,Customer 73,53,India,Delhi,2025-03-21,Fashion,2,336.46,0.18,551.79,UPI,Website,No
+TXN-0073-007,CUST-0073,Customer 73,53,India,Delhi,2024-03-16,Electronics,2,6384.59,0.14,10981.49,COD,Mobile App,No
+TXN-0073-008,CUST-0073,Customer 73,53,India,Delhi,2024-09-21,Sports,4,3691.34,0.1,13288.82,Net Banking,Website,No
+TXN-0074-001,CUST-0074,Customer 74,42,India,Jaipur,2024-03-05,Electronics,1,2957.95,0.13,2573.42,Net Banking,Marketplace,No
+TXN-0074-002,CUST-0074,Customer 74,42,India,Jaipur,2024-03-29,Books,4,3144.1,0.21,9935.36,UPI,Store,No
+TXN-0074-003,CUST-0074,Customer 74,42,India,Jaipur,2024-06-09,Beauty,2,6012.02,0.2,9619.23,COD,Marketplace,No
+TXN-0075-001,CUST-0075,Customer 75,58,USA,Bengaluru,2024-01-12,Home Decor,1,477.92,0.14,411.01,Wallet,Website,No
+TXN-0075-002,CUST-0075,Customer 75,58,USA,Bengaluru,2024-11-08,Beauty,3,1812.14,0.23,4186.04,COD,Mobile App,No
+TXN-0075-003,CUST-0075,Customer 75,58,USA,Bengaluru,2024-06-13,Home Decor,2,4992.55,0.06,9385.99,UPI,Mobile App,No
+TXN-0075-004,CUST-0075,Customer 75,58,USA,Bengaluru,2024-02-25,Toys,5,724.18,0.17,3005.35,Net Banking,Website,No
+TXN-0075-005,CUST-0075,Customer 75,58,USA,Bengaluru,2024-07-21,Toys,3,2953.54,0.17,7354.31,Card,Website,No
+TXN-0075-006,CUST-0075,Customer 75,58,USA,Bengaluru,2024-10-18,Fashion,2,2644.62,0.11,4707.42,COD,Marketplace,No
+TXN-0075-007,CUST-0075,Customer 75,58,USA,Bengaluru,2024-06-05,Grocery,3,7675.47,0.04,22105.35,Net Banking,Mobile App,No
+TXN-0075-008,CUST-0075,Customer 75,58,USA,Bengaluru,2024-08-14,Sports,3,6744.86,0.03,19627.54,Net Banking,Store,No
+TXN-0076-001,CUST-0076,Customer 76,47,Canada,Bengaluru,2025-05-13,Fashion,2,5217.58,0.02,10226.46,Net Banking,Mobile App,No
+TXN-0076-002,CUST-0076,Customer 76,47,Canada,Bengaluru,2024-07-20,Books,1,5860.29,0.22,4571.03,COD,Website,No
+TXN-0076-003,CUST-0076,Customer 76,47,Canada,Bengaluru,2025-02-18,Beauty,1,4480.01,0.14,3852.81,COD,Store,No
+TXN-0076-004,CUST-0076,Customer 76,47,Canada,Bengaluru,2024-06-01,Grocery,4,1902.96,0.19,6165.59,Net Banking,Mobile App,No
+TXN-0076-005,CUST-0076,Customer 76,47,Canada,Bengaluru,2025-04-20,Fashion,4,3006.34,0.0,12025.36,Card,Mobile App,No
+TXN-0076-006,CUST-0076,Customer 76,47,Canada,Bengaluru,2024-05-23,Toys,2,1556.29,0.24,2365.56,Card,Store,No
+TXN-0076-007,CUST-0076,Customer 76,47,Canada,Bengaluru,2025-01-02,Electronics,2,6127.56,0.06,11519.81,Net Banking,Marketplace,No
+TXN-0077-001,CUST-0077,Customer 77,32,India,Chandigarh,2025-01-04,Sports,4,7355.53,0.22,22949.25,UPI,Marketplace,No
+TXN-0077-002,CUST-0077,Customer 77,32,India,Chandigarh,2024-04-15,Books,3,4692.26,0.14,12106.03,Wallet,Store,No
+TXN-0077-003,CUST-0077,Customer 77,32,India,Chandigarh,2025-01-09,Fashion,5,2124.95,0.24,8074.81,Card,Store,No
+TXN-0077-004,CUST-0077,Customer 77,32,India,Chandigarh,2024-12-27,Grocery,4,6372.36,0.22,19881.76,UPI,Mobile App,No
+TXN-0077-005,CUST-0077,Customer 77,32,India,Chandigarh,2025-03-26,Home Decor,2,755.14,0.16,1268.64,Card,Mobile App,No
+TXN-0077-006,CUST-0077,Customer 77,32,India,Chandigarh,2024-07-10,Home Decor,3,4875.86,0.2,11702.06,Card,Store,No
+TXN-0078-001,CUST-0078,Customer 78,39,India,Pune,2025-05-05,Beauty,5,1415.78,0.21,5592.33,UPI,Mobile App,No
+TXN-0078-002,CUST-0078,Customer 78,39,India,Pune,2024-02-14,Home Decor,5,4799.93,0.03,23279.66,COD,Website,No
+TXN-0078-003,CUST-0078,Customer 78,39,India,Pune,2024-05-30,Electronics,2,2177.34,0.05,4136.95,Wallet,Website,No
+TXN-0078-004,CUST-0078,Customer 78,39,India,Pune,2024-10-17,Fashion,2,3676.25,0.25,5514.38,Wallet,Mobile App,No
+TXN-0078-005,CUST-0078,Customer 78,39,India,Pune,2024-08-12,Sports,5,1270.29,0.15,5398.73,Card,Marketplace,No
+TXN-0078-006,CUST-0078,Customer 78,39,India,Pune,2024-06-20,Grocery,4,4832.79,0.02,18944.54,Wallet,Store,No
+TXN-0078-007,CUST-0078,Customer 78,39,India,Pune,2024-05-15,Fashion,1,1738.44,0.21,1373.37,COD,Store,No
+TXN-0078-008,CUST-0078,Customer 78,39,India,Pune,2024-06-02,Fashion,2,3885.57,0.15,6605.47,UPI,Website,No
+TXN-0078-009,CUST-0078,Customer 78,39,India,Pune,2024-04-05,Toys,2,7230.58,0.13,12581.21,UPI,Store,No
+TXN-0078-010,CUST-0078,Customer 78,39,India,Pune,2025-03-06,Grocery,1,5626.5,0.11,5007.59,Wallet,Store,No
+TXN-0079-001,CUST-0079,Customer 79,40,Australia,Hyderabad,2024-04-10,Sports,2,2147.97,0.19,3479.71,UPI,Marketplace,No
+TXN-0079-002,CUST-0079,Customer 79,40,Australia,Hyderabad,2025-02-22,Books,2,192.94,0.19,312.56,UPI,Website,No
+TXN-0079-003,CUST-0079,Customer 79,40,Australia,Hyderabad,2024-01-08,Sports,2,5548.97,0.08,10210.1,Net Banking,Website,No
+TXN-0079-004,CUST-0079,Customer 79,40,Australia,Hyderabad,2024-06-07,Sports,5,2141.02,0.21,8457.03,Wallet,Marketplace,No
+TXN-0079-005,CUST-0079,Customer 79,40,Australia,Hyderabad,2024-10-09,Sports,2,3393.84,0.2,5430.14,Wallet,Mobile App,No
+TXN-0079-006,CUST-0079,Customer 79,40,Australia,Hyderabad,2025-01-14,Toys,3,7909.79,0.14,20407.26,Wallet,Mobile App,No
+TXN-0079-007,CUST-0079,Customer 79,40,Australia,Hyderabad,2024-05-01,Beauty,4,6297.41,0.24,19144.13,UPI,Mobile App,No
+TXN-0079-008,CUST-0079,Customer 79,40,Australia,Hyderabad,2025-06-04,Sports,3,6436.7,0.15,16413.58,UPI,Mobile App,No
+TXN-0079-009,CUST-0079,Customer 79,40,Australia,Hyderabad,2025-02-02,Electronics,1,6612.56,0.12,5819.05,COD,Store,No
+TXN-0079-010,CUST-0079,Customer 79,40,Australia,Hyderabad,2024-03-31,Fashion,3,1890.9,0.02,5559.25,UPI,Store,No
+TXN-0079-011,CUST-0079,Customer 79,40,Australia,Hyderabad,2025-02-14,Books,5,601.08,0.19,2434.37,Card,Store,No
+TXN-0079-012,CUST-0079,Customer 79,40,Australia,Hyderabad,2025-03-25,Electronics,2,6826.96,0.23,10513.52,COD,Marketplace,No
+TXN-0080-001,CUST-0080,Customer 80,30,India,Hyderabad,2024-08-25,Home Decor,1,2973.96,0.16,2498.13,Card,Website,No
+TXN-0080-002,CUST-0080,Customer 80,30,India,Hyderabad,2024-10-09,Sports,3,5406.85,0.1,14598.5,Card,Website,No
+TXN-0080-003,CUST-0080,Customer 80,30,India,Hyderabad,2024-03-11,Fashion,5,2383.28,0.21,9413.96,COD,Marketplace,No
+TXN-0080-004,CUST-0080,Customer 80,30,India,Hyderabad,2024-12-21,Books,2,4909.95,0.05,9328.9,Wallet,Website,No
+TXN-0080-005,CUST-0080,Customer 80,30,India,Hyderabad,2024-09-24,Home Decor,4,4123.97,0.14,14186.46,COD,Marketplace,No
+TXN-0080-006,CUST-0080,Customer 80,30,India,Hyderabad,2024-12-14,Fashion,5,7660.17,0.22,29874.66,COD,Marketplace,No
+TXN-0080-007,CUST-0080,Customer 80,30,India,Hyderabad,2025-03-29,Sports,5,3946.49,0.06,18548.5,Net Banking,Store,No
+TXN-0080-008,CUST-0080,Customer 80,30,India,Hyderabad,2025-04-16,Electronics,4,1062.71,0.02,4165.82,Card,Mobile App,No
+TXN-0080-009,CUST-0080,Customer 80,30,India,Hyderabad,2024-11-19,Sports,3,4204.56,0.0,12613.68,Net Banking,Mobile App,No
+TXN-0080-010,CUST-0080,Customer 80,30,India,Hyderabad,2024-10-21,Fashion,4,5438.53,0.21,17185.75,UPI,Mobile App,No
+TXN-0080-011,CUST-0080,Customer 80,30,India,Hyderabad,2025-05-02,Grocery,3,1865.74,0.14,4813.61,Card,Mobile App,No
+TXN-0080-012,CUST-0080,Customer 80,30,India,Hyderabad,2025-05-25,Beauty,2,5923.12,0.22,9240.07,Card,Mobile App,No
+TXN-0081-001,CUST-0081,Customer 81,30,USA,Hyderabad,2024-12-30,Home Decor,1,1091.05,0.02,1069.23,Wallet,Website,No
+TXN-0081-002,CUST-0081,Customer 81,30,USA,Hyderabad,2024-02-13,Toys,3,5022.24,0.12,13258.71,COD,Marketplace,No
+TXN-0081-003,CUST-0081,Customer 81,30,USA,Hyderabad,2025-05-17,Home Decor,5,2350.09,0.06,11045.42,COD,Mobile App,No
+TXN-0081-004,CUST-0081,Customer 81,30,USA,Hyderabad,2024-02-25,Sports,4,7526.29,0.01,29804.11,Net Banking,Store,No
+TXN-0081-005,CUST-0081,Customer 81,30,USA,Hyderabad,2024-06-27,Toys,1,5631.22,0.12,4955.47,UPI,Website,No
+TXN-0081-006,CUST-0081,Customer 81,30,USA,Hyderabad,2024-08-03,Sports,5,940.87,0.09,4280.96,Net Banking,Mobile App,No
+TXN-0081-007,CUST-0081,Customer 81,30,USA,Hyderabad,2024-09-26,Beauty,3,3850.06,0.15,9817.65,Net Banking,Mobile App,No
+TXN-0081-008,CUST-0081,Customer 81,30,USA,Hyderabad,2025-05-25,Sports,2,3439.88,0.19,5572.61,Net Banking,Store,No
+TXN-0081-009,CUST-0081,Customer 81,30,USA,Hyderabad,2024-10-13,Toys,2,4635.57,0.24,7046.07,Card,Website,No
+TXN-0081-010,CUST-0081,Customer 81,30,USA,Hyderabad,2024-10-03,Beauty,5,3542.92,0.1,15943.14,Card,Mobile App,No
+TXN-0081-011,CUST-0081,Customer 81,30,USA,Hyderabad,2025-04-29,Electronics,2,3458.94,0.03,6710.34,COD,Marketplace,No
+TXN-0081-012,CUST-0081,Customer 81,30,USA,Hyderabad,2025-05-13,Books,3,4562.79,0.14,11772.0,Wallet,Website,No
+TXN-0082-001,CUST-0082,Customer 82,28,India,Mumbai,2025-05-02,Fashion,4,5995.06,0.06,22541.43,Net Banking,Marketplace,No
+TXN-0082-002,CUST-0082,Customer 82,28,India,Mumbai,2024-12-18,Electronics,4,1101.71,0.22,3437.34,COD,Mobile App,No
+TXN-0082-003,CUST-0082,Customer 82,28,India,Mumbai,2024-06-27,Books,3,2701.96,0.13,7052.12,Wallet,Website,No
+TXN-0082-004,CUST-0082,Customer 82,28,India,Mumbai,2025-01-25,Books,4,5108.94,0.04,19618.33,Card,Marketplace,No
+TXN-0082-005,CUST-0082,Customer 82,28,India,Mumbai,2025-03-07,Sports,1,771.03,0.09,701.64,Net Banking,Marketplace,No
+TXN-0082-006,CUST-0082,Customer 82,28,India,Mumbai,2024-10-25,Books,5,5210.46,0.07,24228.64,Wallet,Marketplace,No
+TXN-0082-007,CUST-0082,Customer 82,28,India,Mumbai,2025-04-06,Sports,2,1593.51,0.01,3155.15,Card,Marketplace,No
+TXN-0083-001,CUST-0083,Customer 83,23,USA,Mumbai,2024-04-15,Fashion,1,7503.83,0.12,6603.37,UPI,Website,No
+TXN-0083-002,CUST-0083,Customer 83,23,USA,Mumbai,2025-02-10,Fashion,1,2210.25,0.04,2121.84,Wallet,Marketplace,No
+TXN-0083-003,CUST-0083,Customer 83,23,USA,Mumbai,2024-08-22,Beauty,3,3628.81,0.03,10559.84,COD,Mobile App,No
+TXN-0083-004,CUST-0083,Customer 83,23,USA,Mumbai,2024-01-30,Electronics,3,6903.9,0.08,19054.76,Wallet,Store,No
+TXN-0083-005,CUST-0083,Customer 83,23,USA,Mumbai,2024-10-05,Toys,2,7760.91,0.17,12883.11,Card,Store,No
+TXN-0083-006,CUST-0083,Customer 83,23,USA,Mumbai,2025-03-21,Books,3,3930.97,0.06,11085.34,UPI,Store,No
+TXN-0083-007,CUST-0083,Customer 83,23,USA,Mumbai,2024-11-11,Grocery,4,2189.49,0.08,8057.32,UPI,Mobile App,No
+TXN-0083-008,CUST-0083,Customer 83,23,USA,Mumbai,2024-12-18,Books,4,4350.53,0.17,14443.76,Wallet,Store,No
+TXN-0083-009,CUST-0083,Customer 83,23,USA,Mumbai,2024-11-02,Electronics,4,6414.02,0.15,21807.67,UPI,Marketplace,No
+TXN-0084-001,CUST-0084,Customer 84,30,Canada,Jaipur,2025-02-08,Beauty,2,5762.26,0.16,9680.6,Wallet,Mobile App,No
+TXN-0084-002,CUST-0084,Customer 84,30,Canada,Jaipur,2024-09-26,Fashion,4,5058.79,0.13,17604.59,COD,Marketplace,No
+TXN-0084-003,CUST-0084,Customer 84,30,Canada,Jaipur,2024-10-18,Books,4,1625.8,0.02,6373.14,Card,Marketplace,No
+TXN-0084-004,CUST-0084,Customer 84,30,Canada,Jaipur,2024-04-23,Toys,5,3704.22,0.18,15187.3,Wallet,Mobile App,No
+TXN-0084-005,CUST-0084,Customer 84,30,Canada,Jaipur,2024-11-24,Electronics,2,539.61,0.13,938.92,Card,Website,No
+TXN-0084-006,CUST-0084,Customer 84,30,Canada,Jaipur,2024-10-15,Books,2,5764.29,0.18,9453.44,Card,Website,No
+TXN-0084-007,CUST-0084,Customer 84,30,Canada,Jaipur,2024-06-03,Electronics,4,1854.93,0.11,6603.55,Wallet,Marketplace,No
+TXN-0084-008,CUST-0084,Customer 84,30,Canada,Jaipur,2025-04-19,Electronics,3,779.75,0.19,1894.79,Card,Website,No
+TXN-0084-009,CUST-0084,Customer 84,30,Canada,Jaipur,2024-09-29,Sports,1,4414.06,0.05,4193.36,Net Banking,Store,No
+TXN-0085-001,CUST-0085,Customer 85,18,India,Hyderabad,2025-01-29,Toys,2,5940.31,0.01,11761.81,Wallet,Website,No
+TXN-0085-002,CUST-0085,Customer 85,18,India,Hyderabad,2024-08-01,Toys,4,5499.32,0.08,20237.5,Net Banking,Mobile App,No
+TXN-0085-003,CUST-0085,Customer 85,18,India,Hyderabad,2024-02-13,Fashion,3,3927.65,0.07,10958.14,Net Banking,Website,No
+TXN-0085-004,CUST-0085,Customer 85,18,India,Hyderabad,2024-08-11,Fashion,2,5118.34,0.08,9417.75,Card,Marketplace,No
+TXN-0085-005,CUST-0085,Customer 85,18,India,Hyderabad,2024-05-02,Sports,2,220.1,0.01,435.8,Wallet,Mobile App,No
+TXN-0085-006,CUST-0085,Customer 85,18,India,Hyderabad,2025-01-15,Fashion,2,1387.93,0.02,2720.34,COD,Marketplace,No
+TXN-0086-001,CUST-0086,Customer 86,58,India,Delhi,2024-06-06,Fashion,2,3979.57,0.08,7322.41,COD,Marketplace,No
+TXN-0086-002,CUST-0086,Customer 86,58,India,Delhi,2025-03-25,Beauty,1,5560.61,0.09,5060.16,Card,Marketplace,No
+TXN-0086-003,CUST-0086,Customer 86,58,India,Delhi,2024-02-10,Toys,4,4538.34,0.14,15611.89,Wallet,Mobile App,No
+TXN-0086-004,CUST-0086,Customer 86,58,India,Delhi,2024-07-10,Grocery,3,5899.36,0.07,16459.21,COD,Mobile App,No
+TXN-0086-005,CUST-0086,Customer 86,58,India,Delhi,2024-03-11,Home Decor,4,2471.03,0.07,9192.23,Net Banking,Store,No
+TXN-0086-006,CUST-0086,Customer 86,58,India,Delhi,2024-01-01,Sports,2,7081.02,0.15,12037.73,Net Banking,Mobile App,No
+TXN-0086-007,CUST-0086,Customer 86,58,India,Delhi,2024-11-24,Fashion,5,6579.54,0.05,31252.81,Wallet,Mobile App,No
+TXN-0086-008,CUST-0086,Customer 86,58,India,Delhi,2024-10-16,Grocery,4,5181.1,0.03,20102.67,COD,Website,No
+TXN-0087-001,CUST-0087,Customer 87,20,USA,Mumbai,2024-07-25,Fashion,4,1654.19,0.01,6550.59,Wallet,Store,No
+TXN-0087-002,CUST-0087,Customer 87,20,USA,Mumbai,2024-09-19,Electronics,3,1882.67,0.18,4631.37,UPI,Mobile App,No
+TXN-0087-003,CUST-0087,Customer 87,20,USA,Mumbai,2025-05-18,Fashion,4,6438.01,0.02,25237.0,COD,Store,No
+TXN-0088-001,CUST-0088,Customer 88,41,India,Hyderabad,2024-09-29,Electronics,1,6700.48,0.02,6566.47,Card,Website,No
+TXN-0088-002,CUST-0088,Customer 88,41,India,Hyderabad,2024-04-13,Beauty,5,3174.85,0.05,15080.54,Card,Mobile App,No
+TXN-0088-003,CUST-0088,Customer 88,41,India,Hyderabad,2025-03-01,Fashion,5,2960.01,0.11,13172.04,Wallet,Website,No
+TXN-0088-004,CUST-0088,Customer 88,41,India,Hyderabad,2024-06-19,Home Decor,5,3302.22,0.08,15190.21,Card,Store,No
+TXN-0088-005,CUST-0088,Customer 88,41,India,Hyderabad,2024-12-26,Grocery,5,7932.98,0.08,36491.71,Net Banking,Store,No
+TXN-0088-006,CUST-0088,Customer 88,41,India,Hyderabad,2025-03-16,Grocery,5,2039.67,0.14,8770.58,Wallet,Marketplace,No
+TXN-0088-007,CUST-0088,Customer 88,41,India,Hyderabad,2025-01-03,Toys,4,7684.62,0.0,30738.48,UPI,Marketplace,No
+TXN-0088-008,CUST-0088,Customer 88,41,India,Hyderabad,2024-01-17,Home Decor,3,201.57,0.25,453.53,Card,Marketplace,No
+TXN-0088-009,CUST-0088,Customer 88,41,India,Hyderabad,2024-01-23,Books,5,4163.48,0.14,17902.96,COD,Mobile App,No
+TXN-0088-010,CUST-0088,Customer 88,41,India,Hyderabad,2024-04-06,Electronics,4,2941.9,0.03,11414.57,Net Banking,Mobile App,No
+TXN-0088-011,CUST-0088,Customer 88,41,India,Hyderabad,2024-08-26,Books,3,871.46,0.1,2352.94,Card,Website,No
+TXN-0088-012,CUST-0088,Customer 88,41,India,Hyderabad,2024-11-28,Toys,2,3982.97,0.22,6213.43,COD,Website,No
+TXN-0089-001,CUST-0089,Customer 89,56,UK,Delhi,2025-01-25,Fashion,1,7386.69,0.08,6795.75,Wallet,Store,No
+TXN-0089-002,CUST-0089,Customer 89,56,UK,Delhi,2024-05-03,Beauty,5,7439.93,0.16,31247.71,Wallet,Website,No
+TXN-0089-003,CUST-0089,Customer 89,56,UK,Delhi,2024-11-08,Electronics,3,4388.45,0.04,12638.74,COD,Mobile App,No
+TXN-0089-004,CUST-0089,Customer 89,56,UK,Delhi,2024-06-05,Electronics,4,7772.67,0.19,25183.45,COD,Website,No
+TXN-0089-005,CUST-0089,Customer 89,56,UK,Delhi,2024-08-15,Sports,3,6322.99,0.04,18210.21,Net Banking,Website,No
+TXN-0089-006,CUST-0089,Customer 89,56,UK,Delhi,2025-05-02,Electronics,5,3283.65,0.02,16089.89,COD,Store,No
+TXN-0089-007,CUST-0089,Customer 89,56,UK,Delhi,2024-05-13,Home Decor,4,4540.47,0.12,15982.45,COD,Mobile App,No
+TXN-0089-008,CUST-0089,Customer 89,56,UK,Delhi,2024-09-09,Beauty,1,2240.12,0.11,1993.71,COD,Website,No
+TXN-0089-009,CUST-0089,Customer 89,56,UK,Delhi,2024-04-25,Sports,4,3017.35,0.05,11465.93,Net Banking,Website,No
+TXN-0089-010,CUST-0089,Customer 89,56,UK,Delhi,2024-11-08,Home Decor,3,4987.33,0.25,11221.49,Wallet,Mobile App,No
+TXN-0089-011,CUST-0089,Customer 89,56,UK,Delhi,2025-03-27,Electronics,2,1717.53,0.09,3125.9,UPI,Website,No
+TXN-0089-012,CUST-0089,Customer 89,56,UK,Delhi,2024-02-25,Beauty,5,7424.83,0.22,28956.84,Net Banking,Website,No
+TXN-0090-001,CUST-0090,Customer 90,39,India,Bengaluru,2025-04-27,Electronics,3,1790.72,0.13,4673.78,Card,Marketplace,No
+TXN-0090-002,CUST-0090,Customer 90,39,India,Bengaluru,2025-05-09,Home Decor,1,3106.36,0.23,2391.9,COD,Website,No
+TXN-0090-003,CUST-0090,Customer 90,39,India,Bengaluru,2024-09-18,Home Decor,1,2379.51,0.2,1903.61,COD,Marketplace,No
+TXN-0090-004,CUST-0090,Customer 90,39,India,Bengaluru,2024-02-24,Toys,1,672.79,0.17,558.42,Net Banking,Website,No
+TXN-0090-005,CUST-0090,Customer 90,39,India,Bengaluru,2024-01-20,Books,4,1964.67,0.1,7072.81,UPI,Marketplace,No
+TXN-0090-006,CUST-0090,Customer 90,39,India,Bengaluru,2025-05-11,Fashion,2,1711.17,0.24,2600.98,COD,Website,No
+TXN-0090-007,CUST-0090,Customer 90,39,India,Bengaluru,2024-02-10,Beauty,5,2543.68,0.12,11192.19,Card,Website,No
+TXN-0090-008,CUST-0090,Customer 90,39,India,Bengaluru,2024-12-21,Grocery,3,5058.06,0.06,14263.73,COD,Marketplace,No
+TXN-0090-009,CUST-0090,Customer 90,39,India,Bengaluru,2024-03-04,Books,4,7139.66,0.2,22846.91,UPI,Marketplace,No
+TXN-0090-010,CUST-0090,Customer 90,39,India,Bengaluru,2024-08-18,Home Decor,3,7192.83,0.16,18125.93,UPI,Store,No
+TXN-0091-001,CUST-0091,Customer 91,51,Australia,Hyderabad,2025-03-03,Beauty,5,1349.08,0.24,5126.5,COD,Marketplace,No
+TXN-0091-002,CUST-0091,Customer 91,51,Australia,Hyderabad,2025-04-04,Home Decor,2,5271.91,0.15,8962.25,Card,Mobile App,No
+TXN-0091-003,CUST-0091,Customer 91,51,Australia,Hyderabad,2024-11-12,Home Decor,4,7966.13,0.24,24217.04,Card,Mobile App,No
+TXN-0091-004,CUST-0091,Customer 91,51,Australia,Hyderabad,2024-11-21,Fashion,5,4333.75,0.18,17768.38,Card,Marketplace,No
+TXN-0091-005,CUST-0091,Customer 91,51,Australia,Hyderabad,2024-05-29,Electronics,3,7059.04,0.1,19059.41,Wallet,Marketplace,No
+TXN-0091-006,CUST-0091,Customer 91,51,Australia,Hyderabad,2025-03-29,Books,2,6266.0,0.03,12156.04,Card,Website,No
+TXN-0092-001,CUST-0092,Customer 92,57,Australia,Bengaluru,2024-08-24,Beauty,2,5545.92,0.09,10093.57,Wallet,Mobile App,No
+TXN-0092-002,CUST-0092,Customer 92,57,Australia,Bengaluru,2025-05-29,Toys,3,1594.22,0.1,4304.39,Wallet,Mobile App,No
+TXN-0092-003,CUST-0092,Customer 92,57,Australia,Bengaluru,2024-06-16,Beauty,2,403.0,0.19,652.86,UPI,Marketplace,No
+TXN-0092-004,CUST-0092,Customer 92,57,Australia,Bengaluru,2025-02-26,Beauty,2,6098.55,0.02,11953.16,Wallet,Store,No
+TXN-0092-005,CUST-0092,Customer 92,57,Australia,Bengaluru,2024-11-28,Toys,2,3506.31,0.19,5680.22,COD,Store,No
+TXN-0092-006,CUST-0092,Customer 92,57,Australia,Bengaluru,2024-11-16,Sports,5,7522.24,0.14,32345.63,COD,Website,No
+TXN-0092-007,CUST-0092,Customer 92,57,Australia,Bengaluru,2024-04-21,Toys,4,6642.03,0.01,26302.44,Card,Store,No
+TXN-0092-008,CUST-0092,Customer 92,57,Australia,Bengaluru,2024-02-10,Sports,5,6156.5,0.24,23394.7,Card,Marketplace,No
+TXN-0092-009,CUST-0092,Customer 92,57,Australia,Bengaluru,2025-03-26,Sports,3,6223.36,0.07,17363.17,Card,Store,No
+TXN-0092-010,CUST-0092,Customer 92,57,Australia,Bengaluru,2024-10-28,Electronics,5,7243.85,0.12,31872.94,Wallet,Website,No
+TXN-0092-011,CUST-0092,Customer 92,57,Australia,Bengaluru,2025-05-27,Fashion,2,6263.04,0.23,9645.08,COD,Mobile App,No
+TXN-0092-012,CUST-0092,Customer 92,57,Australia,Bengaluru,2025-02-06,Sports,3,3689.45,0.04,10625.62,COD,Mobile App,No
+TXN-0093-001,CUST-0093,Customer 93,47,India,Bengaluru,2024-06-16,Fashion,1,1046.19,0.11,931.11,Net Banking,Website,No
+TXN-0093-002,CUST-0093,Customer 93,47,India,Bengaluru,2025-01-28,Home Decor,4,4470.22,0.01,17702.07,Card,Marketplace,No
+TXN-0093-003,CUST-0093,Customer 93,47,India,Bengaluru,2024-06-02,Home Decor,2,1554.1,0.18,2548.72,Wallet,Marketplace,No
+TXN-0093-004,CUST-0093,Customer 93,47,India,Bengaluru,2024-11-12,Toys,3,5067.65,0.03,14746.86,Card,Mobile App,No
+TXN-0093-005,CUST-0093,Customer 93,47,India,Bengaluru,2024-01-04,Books,1,3750.34,0.21,2962.77,COD,Website,No
+TXN-0093-006,CUST-0093,Customer 93,47,India,Bengaluru,2025-05-20,Beauty,2,4772.57,0.12,8399.72,Wallet,Store,No
+TXN-0093-007,CUST-0093,Customer 93,47,India,Bengaluru,2024-03-22,Electronics,2,7075.02,0.07,13159.54,COD,Mobile App,No
+TXN-0093-008,CUST-0093,Customer 93,47,India,Bengaluru,2024-02-20,Home Decor,2,582.25,0.09,1059.69,Card,Website,No
+TXN-0094-001,CUST-0094,Customer 94,60,Australia,Hyderabad,2024-11-01,Grocery,1,534.9,0.1,481.41,Card,Mobile App,No
+TXN-0094-002,CUST-0094,Customer 94,60,Australia,Hyderabad,2024-10-18,Home Decor,4,6032.28,0.09,21957.5,UPI,Website,No
+TXN-0094-003,CUST-0094,Customer 94,60,Australia,Hyderabad,2024-11-02,Grocery,3,7195.61,0.21,17053.6,Wallet,Website,No
+TXN-0094-004,CUST-0094,Customer 94,60,Australia,Hyderabad,2024-10-26,Toys,2,1107.88,0.21,1750.45,Net Banking,Store,No
+TXN-0094-005,CUST-0094,Customer 94,60,Australia,Hyderabad,2024-08-02,Beauty,5,606.75,0.14,2609.03,COD,Website,No
+TXN-0094-006,CUST-0094,Customer 94,60,Australia,Hyderabad,2025-05-10,Books,4,4929.43,0.08,18140.3,COD,Marketplace,No
+TXN-0094-007,CUST-0094,Customer 94,60,Australia,Hyderabad,2024-05-12,Toys,5,5874.1,0.12,25846.04,Card,Mobile App,No
+TXN-0094-008,CUST-0094,Customer 94,60,Australia,Hyderabad,2024-10-24,Beauty,1,1077.93,0.12,948.58,UPI,Mobile App,No
+TXN-0094-009,CUST-0094,Customer 94,60,Australia,Hyderabad,2025-02-28,Sports,1,2770.27,0.14,2382.43,Card,Website,No
+TXN-0094-010,CUST-0094,Customer 94,60,Australia,Hyderabad,2024-07-25,Books,3,6353.03,0.08,17534.36,COD,Marketplace,No
+TXN-0094-011,CUST-0094,Customer 94,60,Australia,Hyderabad,2024-01-07,Fashion,3,2829.69,0.18,6961.04,COD,Website,No
+TXN-0094-012,CUST-0094,Customer 94,60,Australia,Hyderabad,2024-06-28,Beauty,3,6695.53,0.23,15466.67,Wallet,Store,No
+TXN-0095-001,CUST-0095,Customer 95,20,USA,Pune,2025-04-16,Grocery,4,6304.31,0.1,22695.52,UPI,Marketplace,No
+TXN-0095-002,CUST-0095,Customer 95,20,USA,Pune,2024-11-19,Electronics,2,4682.57,0.08,8615.93,Net Banking,Website,No
+TXN-0095-003,CUST-0095,Customer 95,20,USA,Pune,2024-06-01,Books,1,2812.35,0.09,2559.24,COD,Mobile App,No
+TXN-0095-004,CUST-0095,Customer 95,20,USA,Pune,2025-02-02,Home Decor,5,1067.23,0.2,4268.92,Net Banking,Marketplace,No
+TXN-0095-005,CUST-0095,Customer 95,20,USA,Pune,2024-02-02,Books,4,831.36,0.22,2593.84,Net Banking,Store,No
+TXN-0096-001,CUST-0096,Customer 96,37,USA,Jaipur,2024-06-28,Fashion,3,6311.81,0.19,15337.7,UPI,Store,No
+TXN-0096-002,CUST-0096,Customer 96,37,USA,Jaipur,2025-06-02,Electronics,4,7253.9,0.04,27854.98,Net Banking,Store,No
+TXN-0096-003,CUST-0096,Customer 96,37,USA,Jaipur,2024-11-13,Grocery,2,6190.43,0.02,12133.24,COD,Mobile App,No
+TXN-0096-004,CUST-0096,Customer 96,37,USA,Jaipur,2024-07-29,Electronics,4,3192.57,0.22,9960.82,UPI,Website,No
+TXN-0096-005,CUST-0096,Customer 96,37,USA,Jaipur,2024-11-14,Electronics,5,6994.22,0.08,32173.41,UPI,Website,No
+TXN-0096-006,CUST-0096,Customer 96,37,USA,Jaipur,2024-11-15,Electronics,5,6104.18,0.16,25637.56,Card,Marketplace,No
+TXN-0096-007,CUST-0096,Customer 96,37,USA,Jaipur,2024-07-24,Beauty,3,2321.7,0.08,6407.89,Wallet,Website,No
+TXN-0097-001,CUST-0097,Customer 97,35,USA,Mumbai,2024-04-27,Electronics,5,4543.06,0.03,22033.84,COD,Marketplace,No
+TXN-0097-002,CUST-0097,Customer 97,35,USA,Mumbai,2024-11-22,Books,2,7554.73,0.2,12087.57,COD,Mobile App,No
+TXN-0097-003,CUST-0097,Customer 97,35,USA,Mumbai,2024-06-24,Fashion,3,4964.11,0.08,13700.94,Wallet,Website,No
+TXN-0097-004,CUST-0097,Customer 97,35,USA,Mumbai,2024-05-13,Electronics,4,7240.85,0.01,28673.77,Wallet,Website,No
+TXN-0097-005,CUST-0097,Customer 97,35,USA,Mumbai,2024-03-29,Sports,4,1555.02,0.15,5287.07,COD,Store,No
+TXN-0097-006,CUST-0097,Customer 97,35,USA,Mumbai,2024-12-30,Books,3,6566.92,0.18,16154.62,COD,Website,No
+TXN-0097-007,CUST-0097,Customer 97,35,USA,Mumbai,2025-04-21,Home Decor,1,6530.88,0.23,5028.78,Wallet,Website,No
+TXN-0098-001,CUST-0098,Customer 98,47,UK,Chandigarh,2025-04-26,Beauty,2,1278.22,0.22,1994.02,Net Banking,Marketplace,No
+TXN-0098-002,CUST-0098,Customer 98,47,UK,Chandigarh,2025-02-05,Home Decor,3,6341.91,0.22,14840.07,Wallet,Store,No
+TXN-0098-003,CUST-0098,Customer 98,47,UK,Chandigarh,2024-01-31,Fashion,4,1036.16,0.12,3647.28,Card,Marketplace,No
+TXN-0098-004,CUST-0098,Customer 98,47,UK,Chandigarh,2024-12-22,Home Decor,5,958.02,0.2,3832.08,UPI,Marketplace,No
+TXN-0098-005,CUST-0098,Customer 98,47,UK,Chandigarh,2024-03-13,Books,5,3768.65,0.15,16016.76,Card,Mobile App,No
+TXN-0098-006,CUST-0098,Customer 98,47,UK,Chandigarh,2024-06-11,Toys,4,668.57,0.05,2540.57,COD,Store,No
+TXN-0098-007,CUST-0098,Customer 98,47,UK,Chandigarh,2025-03-21,Grocery,5,5598.95,0.04,26874.96,UPI,Store,No
+TXN-0098-008,CUST-0098,Customer 98,47,UK,Chandigarh,2024-04-27,Toys,3,4507.44,0.21,10682.63,Card,Marketplace,No
+TXN-0098-009,CUST-0098,Customer 98,47,UK,Chandigarh,2025-02-19,Fashion,5,1003.65,0.2,4014.6,Wallet,Marketplace,No
+TXN-0098-010,CUST-0098,Customer 98,47,UK,Chandigarh,2025-05-21,Electronics,1,1858.25,0.03,1802.5,COD,Website,No
+TXN-0099-001,CUST-0099,Customer 99,27,USA,Pune,2024-10-25,Sports,5,4686.76,0.05,22262.11,Net Banking,Marketplace,No
+TXN-0099-002,CUST-0099,Customer 99,27,USA,Pune,2024-11-07,Sports,3,7923.77,0.15,20205.61,COD,Store,No
+TXN-0099-003,CUST-0099,Customer 99,27,USA,Pune,2024-05-10,Books,1,3048.4,0.14,2621.62,UPI,Website,No
+TXN-0099-004,CUST-0099,Customer 99,27,USA,Pune,2025-01-02,Fashion,3,6945.59,0.06,19586.56,COD,Store,No
+TXN-0099-005,CUST-0099,Customer 99,27,USA,Pune,2024-11-21,Sports,4,3145.29,0.14,10819.8,Card,Store,No
+TXN-0099-006,CUST-0099,Customer 99,27,USA,Pune,2024-05-22,Beauty,5,3169.07,0.23,12200.92,Wallet,Mobile App,No
+TXN-0099-007,CUST-0099,Customer 99,27,USA,Pune,2024-10-22,Home Decor,2,241.08,0.16,405.01,Card,Store,No
+TXN-0099-008,CUST-0099,Customer 99,27,USA,Pune,2025-03-23,Home Decor,1,1227.18,0.2,981.74,Wallet,Store,No
+TXN-0099-009,CUST-0099,Customer 99,27,USA,Pune,2024-07-03,Toys,5,3479.38,0.21,13743.55,Wallet,Marketplace,No
+TXN-0099-010,CUST-0099,Customer 99,27,USA,Pune,2024-08-19,Home Decor,4,4895.9,0.14,16841.9,Card,Marketplace,No
+TXN-0099-011,CUST-0099,Customer 99,27,USA,Pune,2025-02-24,Grocery,1,7829.13,0.14,6733.05,Net Banking,Website,No
+TXN-0100-001,CUST-0100,Customer 100,55,Canada,Chandigarh,2024-05-25,Books,4,4208.05,0.13,14644.01,COD,Website,No
+TXN-0100-002,CUST-0100,Customer 100,55,Canada,Chandigarh,2024-09-08,Toys,1,5519.98,0.13,4802.38,COD,Marketplace,No
+TXN-0100-003,CUST-0100,Customer 100,55,Canada,Chandigarh,2024-02-24,Grocery,5,6261.44,0.12,27550.34,COD,Store,No
+TXN-0100-004,CUST-0100,Customer 100,55,Canada,Chandigarh,2024-12-05,Sports,3,7690.56,0.2,18457.34,Net Banking,Mobile App,No
