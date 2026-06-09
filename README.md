@@ -406,14 +406,17 @@ cd customer-value-intelligence-system-cvis
 ### Install Dependencies
 
 ```bash
-pip install -r requirements.txt
-```
+## Run Locally
 
-### Start Application
+**Prerequisites:**  Node.js
 
-```bash
-npm install
-npm run dev
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
+
 ```
 
 ---
